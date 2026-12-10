@@ -1,102 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 652" width="1640" height="652" role="img" aria-label="Provenance and validation"><rect width="1640" height="652" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 868" width="1640" height="868" role="img" aria-label="Provenance and validation"><rect width="1640" height="868" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
 .tt{font-family:"Space Grotesk",Inter,sans-serif;font-size:32px;font-weight:700;fill:#0F172A}
-.st{font-size:16px;fill:#475569}.lt{font-size:17px;font-weight:700}.ls{font-size:13px;fill:#475569}
-.cn{font-size:15px;font-weight:600;fill:#0F172A}.cs{font-size:13px;fill:#475569}
-.al{font-size:12px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="128" width="1544" height="476" rx="14" fill="#EEF6F3" stroke="#1F7A5C" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#1F7A5C"/><text x="72" y="160" class="lt" fill="#1F7A5C">Provenance and validation</text><text x="72" y="180" class="ls">Every claim points to a page we hold, so an agent or a person can check it in seconds</text>
+.st{font-size:19px;fill:#475569}.lt{font-size:20px;font-weight:700}.ls{font-size:15.5px;fill:#475569}
+.cn{font-size:17.5px;font-weight:600;fill:#0F172A}.cs{font-size:15.5px;fill:#475569}
+.al{font-size:14px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="128" width="1544" height="692" rx="14" fill="#EEF6F3" stroke="#1F7A5C" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#1F7A5C"/><text x="72" y="160" class="lt" fill="#1F7A5C">Provenance and validation</text><text x="72" y="184" class="ls">Every claim points to a page we hold, so an agent or a person can check it in seconds</text>
 
 <text x="48" y="62" class="tt">Provenance and validation</text>
 <text x="48" y="92" class="st">Every claim points to a page we hold, so an agent or a person can check it in seconds</text>
-<rect x="72.0" y="198" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="86.0" y="214" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(94.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
-<text x="136.0" y="228" class="cn">Filed work</text>
-<text x="136.0" y="250" class="cs">file_work.py checks</text>
-<text x="136.0" y="268" class="cs">identity and pages</text>
-<text x="136.0" y="286" class="cs">SHA-256 against every</text>
-<text x="136.0" y="304" class="cs">project</text>
-<text x="136.0" y="322" class="cs">INVENTORY.tsv and</text>
-<text x="136.0" y="340" class="cs">LEDGER.tsv rows</text>
-<rect x="380.0" y="198" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="394.0" y="214" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(402.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
-<text x="444.0" y="228" class="cn">Page registry</text>
-<text x="444.0" y="250" class="cs">sources/provenance_pages.tsv,</text>
-<text x="444.0" y="268" class="cs">5,000+ rows</text>
-<text x="444.0" y="286" class="cs">Printed page to file and</text>
-<text x="444.0" y="304" class="cs">physical page</text>
-<text x="444.0" y="322" class="cs">Pinned sha256 per file</text>
-<rect x="688.0" y="198" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="702.0" y="214" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(710.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
-<text x="752.0" y="228" class="cn">cite_make.py</text>
-<text x="752.0" y="250" class="cs">Builds each cite from the</text>
-<text x="752.0" y="268" class="cs">registry</text>
-<text x="752.0" y="286" class="cs">Refuses a page not</text>
-<text x="752.0" y="304" class="cs">registered</text>
-<text x="752.0" y="322" class="cs">--quote must occur on that</text>
-<text x="752.0" y="340" class="cs">page</text>
-<rect x="996.0" y="198" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1010.0" y="214" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(1018.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
-<text x="1060.0" y="228" class="cn">Structured cite</text>
-<text x="1060.0" y="250" class="cs">key, loc, supports (the</text>
-<text x="1060.0" y="268" class="cs">claim)</text>
-<text x="1060.0" y="286" class="cs">local: file#page=N</text>
-<text x="1060.0" y="304" class="cs">how: read, or as reported</text>
-<text x="1060.0" y="322" class="cs">by</text>
-<text x="1060.0" y="340" class="cs">date</text>
-<rect x="1304.0" y="198" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1318.0" y="214" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(1326.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
-<text x="1368.0" y="228" class="cn">citecheck (script)</text>
-<text x="1368.0" y="250" class="cs">Page exists, hash still</text>
-<text x="1368.0" y="268" class="cs">matches</text>
-<text x="1368.0" y="286" class="cs">Quote, headword or section</text>
-<text x="1368.0" y="304" class="cs">on the page</text>
-<text x="1368.0" y="322" class="cs">confirmed, verify or</text>
-<text x="1368.0" y="340" class="cs">rejected</text>
-<rect x="72.0" y="406" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="86.0" y="422" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(94.0,430) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
-<text x="136.0" y="436" class="cn">Judges read the rest</text>
-<text x="136.0" y="458" class="cs">Opus opens what the script</text>
-<text x="136.0" y="476" class="cs">cannot confirm</text>
-<text x="136.0" y="494" class="cs">Release adds new registry</text>
-<text x="136.0" y="512" class="cs">rows only after their hash</text>
-<text x="136.0" y="530" class="cs">is checked</text>
-<rect x="380.0" y="406" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="394.0" y="422" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(402.0,430) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
-<text x="444.0" y="436" class="cn">Text provenance</text>
-<text x="444.0" y="458" class="cs">Edition, sigla and</text>
-<text x="444.0" y="476" class="cs">witnesses per text</text>
-<text x="444.0" y="494" class="cs">Apparatus pages mapped to</text>
-<text x="444.0" y="512" class="cs">printed pages</text>
-<text x="444.0" y="530" class="cs">Access log of every source</text>
-<text x="444.0" y="548" class="cs">used</text>
-<rect x="688.0" y="406" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="702.0" y="422" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(710.0,430) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
-<text x="752.0" y="436" class="cn">Alexandria quick check</text>
-<text x="752.0" y="458" class="cs">?key=&lt;key&gt;&amp;page=&lt;N&gt; opens</text>
-<text x="752.0" y="476" class="cs">the cited printed page</text>
-<text x="752.0" y="494" class="cs">resolve-page finds the</text>
-<text x="752.0" y="512" class="cs">leaf, across volume parts</text>
-<text x="752.0" y="530" class="cs">Usages: every place we cite</text>
-<text x="752.0" y="548" class="cs">it</text>
-<rect x="996.0" y="406" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1010.0" y="422" width="38" height="38" rx="8" fill="#1F7A5C"/>
-<g transform="translate(1018.0,430) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
-<text x="1060.0" y="436" class="cn">In the reader</text>
-<text x="1060.0" y="458" class="cs">Citation popup per claim:</text>
-<text x="1060.0" y="476" class="cs">work, page, what it</text>
-<text x="1060.0" y="494" class="cs">supports</text>
-<text x="1060.0" y="512" class="cs">Unreviewed cites shown as</text>
-<text x="1060.0" y="530" class="cs">drafts</text>
-<path d="M336.0 282.0 L378.0 282.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M644.0 282.0 L686.0 282.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M952.0 282.0 L994.0 282.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M1260.0 282.0 L1302.0 282.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M1436.0 366.0 L1436.0 386.0 L204.0 386.0 L204.0 404.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M644.0 490.0 L686.0 490.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M952.0 490.0 L994.0 490.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>
+<rect x="72.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="222" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(94.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="136.0" y="236" class="cn">Filed work</text>
+<text x="136.0" y="261" class="cs">file_work.py checks identity</text>
+<text x="136.0" y="282" class="cs">and pages</text>
+<text x="136.0" y="303" class="cs">SHA-256 against every project</text>
+<text x="136.0" y="324" class="cs">INVENTORY.tsv and LEDGER.tsv</text>
+<text x="136.0" y="345" class="cs">rows</text>
+<rect x="458.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="472.0" y="222" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(480.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="522.0" y="236" class="cn">Page registry</text>
+<text x="522.0" y="261" class="cs">sources/provenance_pages.tsv,</text>
+<text x="522.0" y="282" class="cs">5,000+ rows</text>
+<text x="522.0" y="303" class="cs">Printed page to file and</text>
+<text x="522.0" y="324" class="cs">physical page</text>
+<text x="522.0" y="345" class="cs">Pinned sha256 per file</text>
+<rect x="844.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="858.0" y="222" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(866.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="908.0" y="236" class="cn">cite_make.py</text>
+<text x="908.0" y="261" class="cs">Builds each cite from the</text>
+<text x="908.0" y="282" class="cs">registry</text>
+<text x="908.0" y="303" class="cs">Refuses a page not registered</text>
+<text x="908.0" y="324" class="cs">--quote must occur on that</text>
+<text x="908.0" y="345" class="cs">page</text>
+<rect x="1230.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1244.0" y="222" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(1252.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="1294.0" y="236" class="cn">Structured cite</text>
+<text x="1294.0" y="261" class="cs">key, loc, supports (the claim)</text>
+<text x="1294.0" y="282" class="cs">local: file#page=N</text>
+<text x="1294.0" y="303" class="cs">how: read, or as reported by</text>
+<text x="1294.0" y="324" class="cs">date</text>
+<rect x="72.0" y="414" width="338.0" height="189" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="430" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(94.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="444" class="cn">citecheck (script)</text>
+<text x="136.0" y="469" class="cs">Page exists, hash still</text>
+<text x="136.0" y="490" class="cs">matches</text>
+<text x="136.0" y="511" class="cs">Quote, headword or section on</text>
+<text x="136.0" y="532" class="cs">the page</text>
+<text x="136.0" y="553" class="cs">confirmed, verify or rejected</text>
+<rect x="458.0" y="414" width="338.0" height="189" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="472.0" y="430" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(480.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="522.0" y="444" class="cn">Judges read the rest</text>
+<text x="522.0" y="469" class="cs">Opus opens what the script</text>
+<text x="522.0" y="490" class="cs">cannot confirm</text>
+<text x="522.0" y="511" class="cs">Release adds new registry rows</text>
+<text x="522.0" y="532" class="cs">only after their hash is</text>
+<text x="522.0" y="553" class="cs">checked</text>
+<rect x="844.0" y="414" width="338.0" height="189" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="858.0" y="430" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(866.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="908.0" y="444" class="cn">Text provenance</text>
+<text x="908.0" y="469" class="cs">Edition, sigla and witnesses</text>
+<text x="908.0" y="490" class="cs">per text</text>
+<text x="908.0" y="511" class="cs">Apparatus pages mapped to</text>
+<text x="908.0" y="532" class="cs">printed pages</text>
+<text x="908.0" y="553" class="cs">Access log of every source</text>
+<text x="908.0" y="574" class="cs">used</text>
+<rect x="1230.0" y="414" width="338.0" height="189" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1244.0" y="430" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(1252.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1294.0" y="444" class="cn">Alexandria quick check</text>
+<text x="1294.0" y="469" class="cs">?key=&lt;key&gt;&amp;page=&lt;N&gt; opens the</text>
+<text x="1294.0" y="490" class="cs">cited printed page</text>
+<text x="1294.0" y="511" class="cs">resolve-page finds the leaf,</text>
+<text x="1294.0" y="532" class="cs">across volume parts</text>
+<text x="1294.0" y="553" class="cs">Usages: every place we cite it</text>
+<rect x="72.0" y="643" width="338.0" height="147" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="659" width="38" height="38" rx="8" fill="#1F7A5C"/>
+<g transform="translate(94.0,667) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="136.0" y="673" class="cn">In the reader</text>
+<text x="136.0" y="698" class="cs">Citation popup per claim:</text>
+<text x="136.0" y="719" class="cs">work, page, what it supports</text>
+<text x="136.0" y="740" class="cs">Unreviewed cites shown as</text>
+<text x="136.0" y="761" class="cs">drafts</text>
+<path d="M410.0 290.0 L456.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M796.0 290.0 L842.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1182.0 290.0 L1228.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1399.0 374.0 L1399.0 394.0 L241.0 394.0 L241.0 412.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M410.0 508.5 L456.0 508.5" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1182.0 508.5 L1228.0 508.5" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1399.0 603.0 L1399.0 623.0 L241.0 623.0 L241.0 641.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>

@@ -1,91 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 616" width="1640" height="616" role="img" aria-label="Storage, machine and cloud"><rect width="1640" height="616" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 954" width="1640" height="954" role="img" aria-label="Storage, machine and cloud"><rect width="1640" height="954" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
 .tt{font-family:"Space Grotesk",Inter,sans-serif;font-size:32px;font-weight:700;fill:#0F172A}
-.st{font-size:16px;fill:#475569}.lt{font-size:17px;font-weight:700}.ls{font-size:13px;fill:#475569}
-.cn{font-size:15px;font-weight:600;fill:#0F172A}.cs{font-size:13px;fill:#475569}
-.al{font-size:12px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="128" width="1544" height="440" rx="14" fill="#EEF2F9" stroke="#2F5DA8" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#2F5DA8"/><text x="72" y="160" class="lt" fill="#2F5DA8">Storage, machine and cloud bursts</text><text x="72" y="180" class="ls">Local-first; the cloud scales to zero</text>
+.st{font-size:19px;fill:#475569}.lt{font-size:20px;font-weight:700}.ls{font-size:15.5px;fill:#475569}
+.cn{font-size:17.5px;font-weight:600;fill:#0F172A}.cs{font-size:15.5px;fill:#475569}
+.al{font-size:14px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="128" width="1544" height="778" rx="14" fill="#EEF2F9" stroke="#2F5DA8" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#2F5DA8"/><text x="72" y="160" class="lt" fill="#2F5DA8">Storage, machine and cloud bursts</text><text x="72" y="184" class="ls">Local-first; the cloud scales to zero</text>
 
 <text x="48" y="62" class="tt">Storage, machine and cloud</text>
 <text x="48" y="92" class="st">Local first; the cloud scales to zero</text>
-<rect x="72.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="86.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(94.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
-<text x="136.0" y="228" class="cn">Internal Mac SSD</text>
-<text x="136.0" y="250" class="cs">macOS, swap, /private/tmp</text>
-<text x="136.0" y="268" class="cs">Chrome profile, CLIs</text>
-<text x="136.0" y="286" class="cs">Keep 100 GiB free</text>
-<rect x="380.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="394.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(402.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g>
-<text x="444.0" y="228" class="cn">Mac (control plane)</text>
-<text x="444.0" y="250" class="cs">24 GB, 10 cores</text>
-<text x="444.0" y="268" class="cs">Every lead, worker and</text>
-<text x="444.0" y="286" class="cs">service runs here</text>
-<rect x="688.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="702.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(710.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
-<text x="752.0" y="228" class="cn">External SSD 4 TB</text>
-<text x="752.0" y="250" class="cs">/Volumes/ResearchLab</text>
-<text x="752.0" y="268" class="cs">projects/&lt;repo&gt; (symlinked</text>
-<text x="752.0" y="286" class="cs">~/&lt;repo&gt;)</text>
-<text x="752.0" y="304" class="cs">library/shared, archive;</text>
-<text x="752.0" y="322" class="cs">APFS clones</text>
-<rect x="996.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1010.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(1018.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
-<text x="1060.0" y="228" class="cn">vault_manifest.py sync</text>
-<text x="1060.0" y="250" class="cs">72 GB library copy to the</text>
-<text x="1060.0" y="268" class="cs">vault</text>
-<text x="1060.0" y="286" class="cs">Throttled</text>
-<text x="1060.0" y="304" class="cs">(sync_throttle.py);</text>
-<text x="1060.0" y="322" class="cs">resumable</text>
-<rect x="1304.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1318.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(1326.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
-<text x="1368.0" y="228" class="cn">GCS buckets</text>
-<text x="1368.0" y="250" class="cs">library-vault (read-only to</text>
-<text x="1368.0" y="268" class="cs">workers)</text>
-<text x="1368.0" y="286" class="cs">workspace-sync: git</text>
-<text x="1368.0" y="304" class="cs">bundles, context packs</text>
-<rect x="72.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="86.0" y="404" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(94.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.2 4.2 0 0 0 7 18z"/></g>
-<text x="136.0" y="418" class="cn">Cloud Batch us-west1</text>
-<text x="136.0" y="440" class="cs">Spot c2d-highcpu-16; 4</text>
-<text x="136.0" y="458" class="cs">nodes default, 8 max</text>
-<text x="136.0" y="476" class="cs">OCR in certified languages:</text>
-<text x="136.0" y="494" class="cs">eng, lat, grc</text>
-<text x="136.0" y="512" class="cs">Scale to zero when done</text>
-<rect x="380.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="394.0" y="404" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(402.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3"/><path d="M8 10h8M8 14h5"/></g>
-<text x="444.0" y="418" class="cn">Pull and ingest</text>
-<text x="444.0" y="440" class="cs">lab_burst.py pull, then</text>
-<text x="444.0" y="458" class="cs">ingest-results</text>
-<text x="444.0" y="476" class="cs">Refuses files failing the</text>
-<text x="444.0" y="494" class="cs">manifest hash</text>
-<text x="444.0" y="512" class="cs">Pages into the ocrq cache</text>
-<rect x="688.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="702.0" y="404" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(710.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
-<text x="752.0" y="418" class="cn">Burst guardrails</text>
-<text x="752.0" y="440" class="cs">$100 a month hard cap, $20</text>
-<text x="752.0" y="458" class="cs">a burst</text>
-<text x="752.0" y="476" class="cs">OCR canary per image digest</text>
-<text x="752.0" y="494" class="cs">Parity hold on model jobs</text>
-<text x="752.0" y="512" class="cs">Chief decides by need</text>
-<rect x="996.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
-<rect x="1010.0" y="404" width="38" height="38" rx="8" fill="#2F5DA8"/>
-<g transform="translate(1018.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></g>
-<text x="1060.0" y="418" class="cn">Local UIs</text>
-<text x="1060.0" y="440" class="cs">dash :4791, orchestrator</text>
-<text x="1060.0" y="458" class="cs">:4555</text>
-<text x="1060.0" y="476" class="cs">Alexandria :4780</text>
-<text x="1060.0" y="494" class="cs">Vite dev servers for UI</text>
-<text x="1060.0" y="512" class="cs">work</text>
-<path d="M380.0 273.0 L338.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M644.0 273.0 L686.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M952.0 273.0 L994.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M1260.0 273.0 L1302.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<path d="M1436.0 348.0 L1436.0 368.0 L204.0 368.0 L204.0 386.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
-<text x="820.0" y="192.0" class="al" text-anchor="middle">inputs</text>
-<path d="M336.0 463.0 L378.0 463.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>
+<rect x="72.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="222" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
+<text x="136.0" y="236" class="cn">Internal Mac SSD</text>
+<text x="136.0" y="261" class="cs">macOS, swap, /private/tmp</text>
+<text x="136.0" y="282" class="cs">Chrome profile, CLIs</text>
+<text x="136.0" y="303" class="cs">Keep 100 GiB free</text>
+<rect x="458.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="472.0" y="222" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(480.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g>
+<text x="522.0" y="236" class="cn">Mac (control plane)</text>
+<text x="522.0" y="261" class="cs">24 GB, 10 cores</text>
+<text x="522.0" y="282" class="cs">Every lead, worker and service</text>
+<text x="522.0" y="303" class="cs">runs here</text>
+<rect x="844.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="858.0" y="222" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(866.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
+<text x="908.0" y="236" class="cn">External SSD 4 TB</text>
+<text x="908.0" y="261" class="cs">/Volumes/ResearchLab</text>
+<text x="908.0" y="282" class="cs">projects/&lt;repo&gt; (symlinked</text>
+<text x="908.0" y="303" class="cs">~/&lt;repo&gt;)</text>
+<text x="908.0" y="324" class="cs">library/shared, archive; APFS</text>
+<text x="908.0" y="345" class="cs">clones</text>
+<rect x="1230.0" y="206" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1244.0" y="222" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1252.0,230) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
+<text x="1294.0" y="236" class="cn">vault_manifest.py sync</text>
+<text x="1294.0" y="261" class="cs">72 GB library copy to the</text>
+<text x="1294.0" y="282" class="cs">vault</text>
+<text x="1294.0" y="303" class="cs">Throttled (sync_throttle.py);</text>
+<text x="1294.0" y="324" class="cs">resumable</text>
+<rect x="72.0" y="414" width="338.0" height="254" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="430" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="136.0" y="444" class="cn">GCS buckets</text>
+<text x="136.0" y="469" class="cs">library-vault (read-only to</text>
+<text x="136.0" y="490" class="cs">workers)</text>
+<text x="136.0" y="511" class="cs">workspace-sync: git bundles,</text>
+<text x="136.0" y="532" class="cs">context packs</text>
+<rect x="458.0" y="414" width="338.0" height="254" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="472.0" y="430" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(480.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.2 4.2 0 0 0 7 18z"/></g>
+<text x="522.0" y="444" class="cn">Cloud orchestrator</text>
+<text x="522.0" y="467" class="cn">(lab_burst.py)</text>
+<text x="522.0" y="492" class="cs">Runs on the Mac: estimate,</text>
+<text x="522.0" y="513" class="cs">submit, status, pull, stop</text>
+<text x="522.0" y="534" class="cs">One Batch task per OCR shard</text>
+<text x="522.0" y="555" class="cs">Refuses a job without a passed</text>
+<text x="522.0" y="576" class="cs">canary for the image</text>
+<text x="522.0" y="597" class="cs">Job state in</text>
+<text x="522.0" y="618" class="cs">orchestrator.sqlite3; status</text>
+<text x="522.0" y="639" class="cs">UI :4555</text>
+<rect x="844.0" y="414" width="338.0" height="254" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="858.0" y="430" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(866.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.2 4.2 0 0 0 7 18z"/></g>
+<text x="908.0" y="444" class="cn">Cloud Batch us-west1</text>
+<text x="908.0" y="469" class="cs">Spot c2d-highcpu-16; 4 nodes</text>
+<text x="908.0" y="490" class="cs">default, 8 max</text>
+<text x="908.0" y="511" class="cs">OCR in certified languages:</text>
+<text x="908.0" y="532" class="cs">eng, lat, grc</text>
+<text x="908.0" y="553" class="cs">Scale to zero when done</text>
+<rect x="1230.0" y="414" width="338.0" height="254" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1244.0" y="430" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1252.0,438) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3"/><path d="M8 10h8M8 14h5"/></g>
+<text x="1294.0" y="444" class="cn">Pull and ingest</text>
+<text x="1294.0" y="469" class="cs">lab_burst.py pull, then</text>
+<text x="1294.0" y="490" class="cs">ingest-results</text>
+<text x="1294.0" y="511" class="cs">Refuses files failing the</text>
+<text x="1294.0" y="532" class="cs">manifest hash</text>
+<text x="1294.0" y="553" class="cs">Pages into the ocrq cache</text>
+<rect x="72.0" y="708" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="724" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,732) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="738" class="cn">Burst guardrails</text>
+<text x="136.0" y="763" class="cs">$100 a month hard cap, $20 a</text>
+<text x="136.0" y="784" class="cs">burst</text>
+<text x="136.0" y="805" class="cs">OCR canary per image digest</text>
+<text x="136.0" y="826" class="cs">Parity hold on model jobs</text>
+<text x="136.0" y="847" class="cs">Chief decides by need</text>
+<rect x="458.0" y="708" width="338.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="472.0" y="724" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(480.0,732) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></g>
+<text x="522.0" y="738" class="cn">Local UIs</text>
+<text x="522.0" y="763" class="cs">dash :4791, orchestrator :4555</text>
+<text x="522.0" y="784" class="cs">Alexandria :4780</text>
+<text x="522.0" y="805" class="cs">Vite dev servers for UI work</text>
+<path d="M458.0 290.0 L412.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M796.0 290.0 L842.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1182.0 290.0 L1228.0 290.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1399.0 374.0 L1399.0 394.0 L241.0 394.0 L241.0 412.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1182.0 541.0 L1228.0 541.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M410.0 541.0 L456.0 541.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M796.0 541.0 L842.0 541.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>
