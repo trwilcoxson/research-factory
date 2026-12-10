@@ -46,7 +46,7 @@ footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font
 <div class="wrap">
 <header>
 <h1>Research factory</h1>
-<p class="lede">How four digital scholarly editions of ancient texts are researched, written, checked and published: one Mac, an external drive, a team of Claude agents and scale-to-zero cloud bursts.</p>
+<p class="lede">How four digital scholarly editions of ancient texts are researched, written, checked and published: one Mac, an external drive, a team of AI agents from Anthropic, OpenAI and Google, and scale-to-zero cloud bursts.</p>
 </header>
 
 <h2>The projects</h2>
@@ -62,32 +62,58 @@ footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font
 
 <h2>The whole factory</h2>
 <figure>
-<a class="diagram" href="research-factory.png"><img src="research-factory.png" alt="Architecture diagram of the research factory in thirteen layers: orchestration, library acquisition, search, content lanes, release pipeline, GitHub and Vercel, security, language tools, storage and cloud, then detail views of the orchestrator, communication chain, library services and audio creation." width="4212" height="6648" loading="lazy"></a>
-<figcaption>Open the image for full resolution. Arrows show the main flow of work and data. Layers 10 to 13 zoom in on the parts that are unusual.</figcaption>
+<a class="diagram" href="research-factory.png"><img src="research-factory.png" alt="Architecture diagram of the research factory in fifteen layers: agent architecture, AI providers, direction and guardrails, library acquisition, search, content lanes, release pipeline, GitHub and Vercel, security, language tools, storage and cloud, then detail views of the orchestrator, communication chain, library services and audio creation." width="4212" height="7572" loading="lazy"></a>
+<figcaption>Open the image for full resolution. Arrows show the main flow of work and data. Layers 12 to 15 zoom in on the parts that are unusual.</figcaption>
 </figure>
 
 <h2>How it works, layer by layer</h2>
 
-<h3 class="l1"><span class="n">1</span>Orchestration</h3>
-<p>The owner talks to one agent, the chief, through a project thread. The chief is a long-running Claude session working toward a written goal. It runs thirteen lane leads (notes, books, definitions, new texts, library, infrastructure, the two reader interfaces, the status board, CriticalGNT grammar, release and two canon lanes), each a long-running session with its own goal. Leads launch short-lived workers for the actual writing and checking. Model roles are fixed: Fable designs and audits processes, Opus leads and judges, Sonnet does the work, Haiku handles file utilities.</p>
+<h3 class="l1"><span class="n">1</span>Agent architecture</h3>
+<p>The factory is an orchestrator of orchestrators, run as a production line with clear roles:</p>
+<ul>
+<li><b>Business owner (Tim)</b> sets the direction, the priorities and the quality bar, and approves anything involving accounts, money or outward-facing steps.</li>
+<li><b>Product owner (Claude, in Tim's project thread)</b> turns that direction into goals and a prioritised backlog, records every instruction as a durable rule, and relays between Tim and the team.</li>
+<li><b>Chief, the lead orchestrator</b>, is a long-running Claude session working toward a written goal. It writes each lane lead's goal, routes work, clears blockers and reports up.</li>
+<li><b>Thirteen lane leads</b> each own one line of work: notes, books, definitions, new texts, library, infrastructure, the two reader interfaces, the status board, CriticalGNT grammar, releases and two canon lanes. Each lead is a long-running session with its own goal and finish line.</li>
+<li><b>Workers</b> are short-lived, single-task agents launched by a lead for the actual writing, checking and building. Each reports one line back when it finishes.</li>
+</ul>
 <p>No worker role scales until it passes a launch gate. Each role needs a card (role, method, standards, worked examples), a benchmark of ten or more items scored at 70% or better, and an independent audit.</p>
 
-<h3 class="l2"><span class="n">2</span>Library acquisition</h3>
+<h3 class="l1"><span class="n">2</span>AI providers</h3>
+<p>Three providers work under one policy, one message bus and one set of rule files.</p>
+<ul>
+<li><b>Anthropic Claude</b> runs the chief, every lane lead and most workers, through Claude Code. Model roles are fixed: Fable designs and audits processes, Opus leads and judges, Sonnet writes and builds, and Haiku handles file utilities.</li>
+<li><b>OpenAI Codex</b> takes bounded jobs through <code>codex exec</code>: one fresh task per packet, writing to a declared folder, then exiting. It has been used for work such as audio production batches and drafting the audio playbook.</li>
+<li><b>Google Antigravity (Gemini)</b> built and operates the library runner: the acquisition service, the browser bridge, the Alexandria catalogue and the unified search tool. It takes tool requests through a mailbox. Headless Gemini jobs also give second opinions, such as listening checks on audio.</li>
+</ul>
+<p>Every provider follows the same pattern: a thin coordinator and fresh, bounded workers, never long-running swarms. All of them read the same rule files, and their runs are logged.</p>
+
+<h3 class="l3"><span class="n">3</span>Direction and guardrails</h3>
+<p>Direction flows one way: the business owner sets priorities (gospels and infancy texts first, then apocalypses) and the bar (beat the best published chapters). The product owner turns these into the current goal, and the chief turns that into lane goals with finish lines. Guardrails hold at every level:</p>
+<ul>
+<li><b>Binding rule files</b>: context engineering for agents, note standards, deploy rules, library access rules and the architecture map. Every agent reads them, and every brief passes them on.</li>
+<li><b>Quality gates</b>: role cards and benchmarks, independent audits, two Opus judges, a measured floor, and a zero-error bar on clear tasks.</li>
+<li><b>Spend and machine</b>: each model is used only for its role, a build lock allows one heavy job at a time, a memory governor holds new workers when the Mac is short of memory, and cloud spending has hard caps.</li>
+<li><b>Access and safety</b>: electronic routes only, strictly paced library access, no credentials handled by agents, licensed files kept out of git, and no agent stopping another's processes.</li>
+<li><b>Hold points</b>: accounts, secrets, settings and outward-facing steps wait for the business owner, and nothing ships below the floor.</li>
+<li><b>Feedback</b>: a live board and a report from the chief after each release. A low pass rate is treated as a fault in the agent's context: the context is fixed and the benchmark rerun.</li>
+</ul>
+<h3 class="l2"><span class="n">4</span>Library acquisition</h3>
 <p>Every claim in a note rests on a source the agent opened, so the library comes first. Any agent requests a work with one command. A zero-token service tries the cheapest legitimate route first: something we already hold, then open copies and lending at the Internet Archive, then the universities' licensed e-resources. Access is strictly paced, and the agents never handle credentials. A filing tool checks that the file is the right work and complete before it enters the collection. Every page then goes through one shared OCR queue.</p>
 
-<h3 class="l3"><span class="n">3</span>Search and reference</h3>
+<h3 class="l3"><span class="n">5</span>Search and reference</h3>
 <p>Agents read from an open shelf instead of a cut-down packet. They can search what we hold by passage, lemma or topic, open any page, look up whole lexicon entries, and request anything missing. The Alexandria catalogue indexes about 6,500 files. Its full-text index covers 975,000 pages and 1.96 million verse references. The reference works are the current standard ones: BDAG, Lampe, Crum, Sokoloff, Leslau, the Cambridge Grammar of Classical Greek, and the major commentary series.</p>
 
-<h3 class="l4"><span class="n">4</span>Content lanes</h3>
+<h3 class="l4"><span class="n">6</span>Content lanes</h3>
 <p>Each lane runs the same loop. A Sonnet writer drafts from sources it opened in the run and quotes what it attributes. Two independent Opus judges read the whole draft against the note standards. Measured gates then compare it with a floor, the published notes on Matthew 1: a unit must beat that chapter's depth, citation count and range of modern scholarship. Only work that passes every check goes to the ship queue.</p>
 
-<h3 class="l5"><span class="n">5</span>Release pipeline</h3>
+<h3 class="l5"><span class="n">7</span>Release pipeline</h3>
 <p>Passed work ships in small increments, about every 30 minutes. A ship loop collects up to twelve ready units, runs the gates again, rebuilds only the data that changed, commits, uploads only new files and promotes the release. Live checks then compare the site against the build manifest, and any failure rolls back automatically. Content, code and interface changes each have their own path, so an interface fix does not wait for a data build.</p>
 
-<h3 class="l6"><span class="n">6</span>GitHub, CI/CD and Vercel</h3>
+<h3 class="l6"><span class="n">8</span>GitHub, CI/CD and Vercel</h3>
 <p>The repositories live on GitHub. Production deployments are accepted only from the main branch, and a ruleset protects that branch. GitHub Actions build interface releases on top of the live data and run the interface test suite before promotion. After each content release they also run a verification pass. Vercel hosts both sites with preview and production deployments, file deduplication and one-step rollback.</p>
 
-<h3 class="l7"><span class="n">7</span>Edge and security</h3>
+<h3 class="l7"><span class="n">9</span>Edge and security</h3>
 <ul>
 <li>The sites sit behind Vercel's platform DDoS protection and a firewall rule that bans heavy scrapers.</li>
 <li>Release checks reach production through a secret header. Any bypass for our own checks is temporary, removed afterwards and confirmed gone.</li>
@@ -96,22 +122,22 @@ footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font
 <li>Cloud workers read the library vault read-only, receive keys only in memory, and never receive library credentials.</li>
 </ul>
 
-<h3 class="l8"><span class="n">8</span>Language tools</h3>
+<h3 class="l8"><span class="n">10</span>Language tools</h3>
 <p>Each critical text is tokenised, lemmatised, tagged and parsed with language-specific tools: Stanza, Morpheus and Coptic Scriptorium, plus SEDRA for Syriac and dedicated modules for Ge'ez and Arabic. Words are aligned with the English translation. The build turns this into search, lemma pages, syntax views and a word popup. A separate definitions pipeline drafts a definition for every lemma from whole lexicon entries and every passage where the word occurs. Each definition is verified and judged before the build uses it.</p>
 
-<h3 class="l9"><span class="n">9</span>Storage and cloud bursts</h3>
+<h3 class="l9"><span class="n">11</span>Storage and cloud bursts</h3>
 <p>Everything scholarly lives on a 4 TB external SSD. The Mac's internal disk keeps the operating system, swap and temporary files. A throttled, resumable sync copies the 72 GB library to a private cloud vault. When OCR backs up, a burst starts spot VMs on Google Cloud Batch, but only for languages where cloud OCR has been certified to match the Mac (English, Latin and Greek). Results are hash-checked on the way back, and the cluster scales to zero. Spending has a monthly hard cap and a per-burst cap.</p>
 
-<h3 class="l10"><span class="n">10</span>The orchestrator</h3>
+<h3 class="l10"><span class="n">12</span>The orchestrator</h3>
 <p>A small local service, <code>orchd</code>, keeps every lead running as a streaming Claude session and holds its input. A message to a lead arrives as a new turn while the lead is working, so nobody has to wait for a lead to finish before redirecting it. Leads run in their own process groups and survive a restart of the service. Every event is logged to disk, which also feeds a live status board.</p>
 
-<h3 class="l11"><span class="n">11</span>The communication chain</h3>
+<h3 class="l11"><span class="n">13</span>The communication chain</h3>
 <p>One path runs down and back up: owner, project thread, chief, leads, workers. Each hop is a live message. Workers report one line to their own lead, leads report shipped, blocked or next to the chief, and the chief reports to the owner only what needs attention. Side channels carry tool faults to the library lead, requests to the library runner's mailbox, a one-line decision log, and a list of items waiting on the owner.</p>
 
-<h3 class="l12"><span class="n">12</span>Library services</h3>
+<h3 class="l12"><span class="n">14</span>Library services</h3>
 <p>Inside the library runner, the order is fixed and cheapest first: held check, Internet Archive, the licence check through the library link resolver (which costs no page loads), then the publisher platforms. Every access counts against daily caps, and any warning pauses that source for 24 hours. A night run works through priority lists: reference lexica first, then works blocking a book. New files are filed, OCRed, indexed and added to the catalogue, which agents query through one API.</p>
 
-<h3 class="l13"><span class="n">13</span>Audio</h3>
+<h3 class="l13"><span class="n">15</span>Audio</h3>
 <p>The readers can speak a passage, or a single word, in a reconstructed historical pronunciation: Erasmian Greek, Restored Latin, Sahidic Coptic, and conventions for Syriac, Hebrew, Ge'ez, Arabic and Armenian. Each language has a module that turns every word into IPA. A blind audit of 100 sampled words checks the module first. Rendering estimates the cost before spending anything. It renders one sentence, then ten, then the whole text, and an independent checker must pass each stage. The checker measures loudness, clicks, cuts, pauses and pitch, scores naturalness with DNSMOS and UTMOS, and runs phoneme recognisers against the expected IPA. A human listener has the final say, and synthetic-sounding voices are rejected. Word clips are then cut, aligned to the reader's token ids and published, so playback highlights each word as it is spoken.</p>
 
 <footer>
