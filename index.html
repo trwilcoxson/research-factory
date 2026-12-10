@@ -62,8 +62,8 @@ footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font
 
 <h2>The whole factory</h2>
 <figure>
-<a class="diagram" href="research-factory.png"><img src="research-factory.png" alt="Architecture diagram of the research factory in fifteen layers: agent architecture, AI providers, direction and guardrails, library acquisition, search, content lanes, release pipeline, GitHub and Vercel, security, language tools, storage and cloud, then detail views of the orchestrator, communication chain, library services and audio creation." width="4212" height="7572" loading="lazy"></a>
-<figcaption>Open the image for full resolution. Arrows show the main flow of work and data. Layers 12 to 15 zoom in on the parts that are unusual.</figcaption>
+<a class="diagram" href="research-factory.png"><img src="research-factory.png" alt="Architecture diagram of the research factory in sixteen layers: agent architecture, AI providers, direction and guardrails, library acquisition, search, content lanes, release pipeline, GitHub and Vercel, security, language tools, storage and cloud, then detail views of the orchestrator, communication chain, library services, provenance and validation, and audio creation." width="4212" height="8040" loading="lazy"></a>
+<figcaption>Open the image for full resolution. Arrows show the main flow of work and data. Layers 12 to 16 zoom in on the parts that are unusual.</figcaption>
 </figure>
 
 <h2>How it works, layer by layer</h2>
@@ -137,7 +137,19 @@ footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font
 <h3 class="l12"><span class="n">14</span>Library services</h3>
 <p>Inside the library runner, the order is fixed and cheapest first: held check, Internet Archive, the licence check through the library link resolver (which costs no page loads), then the publisher platforms. Every access counts against daily caps, and any warning pauses that source for 24 hours. A night run works through priority lists: reference lexica first, then works blocking a book. New files are filed, OCRed, indexed and added to the catalogue, which agents query through one API.</p>
 
-<h3 class="l13"><span class="n">15</span>Audio</h3>
+<h3 class="l12"><span class="n">15</span>Provenance and validation</h3>
+<p>Every claim in a note points to a page we hold, so an agent or a person can check it in seconds.</p>
+<ul>
+<li><b>Filed works</b> are checked on arrival (right work, complete, no duplicate by SHA-256) and recorded in the inventory and ledger.</li>
+<li><b>A page registry</b> maps each printed page we rely on to the exact file and physical page, with the file's hash pinned. It holds over 5,000 rows.</li>
+<li><b>Citations are made by tool, never by hand.</b> <code>cite_make.py</code> builds each citation from the registry and refuses a page that is not registered. Each citation records the work, the page, the claim it supports, a link to the page, and whether the author read the source directly or through another scholar's report.</li>
+<li><b>A script checks every citation</b>: the page exists, the file's hash still matches, and the quoted words, headword or section appear on that page. Each citation comes out confirmed, to verify or rejected. Opus judges open whatever the script cannot confirm. A release adds new registry rows only after their hashes are checked.</li>
+<li><b>Each text carries its own provenance</b>: the edition, sigla and witnesses, apparatus pages mapped to printed pages, and an access log of every source used.</li>
+<li><b>Alexandria makes spot checks fast.</b> A link with a work's key and printed page opens that page in the library reader. The page resolver finds the right leaf even when a book is split across files, and a usages view lists every place our projects cite the work.</li>
+<li><b>Readers see the evidence too.</b> Each cited claim has a popup naming the work, the page and what it supports, and unreviewed citations are marked as drafts.</li>
+</ul>
+
+<h3 class="l13"><span class="n">16</span>Audio</h3>
 <p>The readers can speak a passage, or a single word, in a reconstructed historical pronunciation: Erasmian Greek, Restored Latin, Sahidic Coptic, and conventions for Syriac, Hebrew, Ge'ez, Arabic and Armenian. Each language has a module that turns every word into IPA. A blind audit of 100 sampled words checks the module first. Rendering estimates the cost before spending anything. It renders one sentence, then ten, then the whole text, and an independent checker must pass each stage. The checker measures loudness, clicks, cuts, pauses and pitch, scores naturalness with DNSMOS and UTMOS, and runs phoneme recognisers against the expected IPA. A human listener has the final say, and synthetic-sounding voices are rejected. Word clips are then cut, aligned to the reader's token ids and published, so playback highlights each word as it is spoken.</p>
 
 <footer>
