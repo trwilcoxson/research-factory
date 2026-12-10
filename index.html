@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research factory: how the editions are made</title>
+<meta name="description" content="End-to-end architecture of the research factory behind NT-Apokryphen, CriticalGNT, Judaica Antiqua and Early Christian Sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141823;--body:#2A2F3C;--muted:#5A6070;--line:#E3E5EA;--bg:#FBFBFA;--blue:#2F5DA8;--green:#1F7A5C;--clay:#B5561B;--violet:#6B4BA8;--red:#A83A3A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#1E3F78}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 32px}
+h1{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(34px,5vw,52px);line-height:1.08;margin:0 0 16px;color:var(--ink);letter-spacing:-0.01em}
+.lede{font-size:19px;color:var(--muted);margin:0;max-width:680px}
+h2{font-family:"Space Grotesk",Inter,sans-serif;font-size:26px;color:var(--ink);margin:56px 0 12px}
+h3{font-size:17px;margin:32px 0 6px;color:var(--ink)}
+h3 .n{display:inline-block;min-width:30px;font-weight:700}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin:4px 0}
+code{font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:#F0F1F4;padding:1px 5px;border-radius:4px}
+figure{margin:24px 0 8px}
+.diagram{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.diagram img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card h4{margin:0 0 4px;font-size:17px;color:var(--ink)}
+.card p{font-size:15px;margin:0 0 10px;color:var(--body)}
+.card .links{font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.l1 .n,.l9 .n,.l10 .n,.l11 .n{color:var(--blue)}
+.l2 .n,.l3 .n,.l12 .n{color:var(--green)}
+.l4 .n,.l8 .n,.l13 .n{color:var(--clay)}
+.l5 .n,.l6 .n{color:var(--violet)}
+.l7 .n{color:var(--red)}
+footer{margin:72px 0 48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Research factory</h1>
+<p class="lede">How four digital scholarly editions of ancient texts are researched, written, checked and published: one Mac, an external drive, a team of Claude agents and scale-to-zero cloud bursts.</p>
+</header>
+
+<h2>The projects</h2>
+<p>The factory builds and maintains these sites. Each one is a full reading environment: critical text, apparatus, translation, notes, and word-level language tools.</p>
+<div class="grid">
+<div class="card"><h4>NT-Apokryphen</h4><p>Early Christian apocrypha: critical texts, translations and scholarly notes in Greek, Latin, Coptic, Syriac, Ge'ez, Arabic and Armenian.</p><div class="links"><a href="https://nt-apokryphen.org">nt-apokryphen.org</a> · <a href="https://github.com/trwilcoxson/nt-apokryphen">repository</a><span class="tag">private</span></div></div>
+<div class="card"><h4>CriticalGNT</h4><p>A critical Greek New Testament with apparatus, grammar notes, definitions and commentary for all 27 books.</p><div class="links"><a href="https://criticalgnt.org">criticalgnt.org</a> · <a href="https://github.com/trwilcoxson/criticalgnt">repository</a><span class="tag">private</span></div></div>
+<div class="card"><h4>Judaica Antiqua</h4><p>A digital corpus of ancient Jewish literature.</p><div class="links"><a href="https://judaica-antiqua.org">judaica-antiqua.org</a> · <a href="https://github.com/trwilcoxson/judaica-antiqua">repository</a><span class="tag">private</span></div></div>
+<div class="card"><h4>Early Christian Sources</h4><p>A sourcebook of early Christian testimony on the scriptures.</p><div class="links"><a href="https://cas.earlychristiansources.org">cas.earlychristiansources.org</a></div></div>
+<div class="card"><h4>Alexandria library</h4><p>The shared scholarly library: catalogue, PDF reader, full-text search, citation cross-references and an agent API.</p><div class="links"><a href="https://github.com/trwilcoxson/alexandria-library">repository</a><span class="tag">private</span></div></div>
+<div class="card"><h4>Research lab orchestrator</h4><p>Cloud bursts on Google Cloud Batch with a private library vault, used when the Mac runs short of memory or CPU.</p><div class="links"><a href="https://github.com/trwilcoxson/research-lab-orchestrator">repository</a><span class="tag">private</span></div></div>
+</div>
+
+<h2>The whole factory</h2>
+<figure>
+<a class="diagram" href="research-factory.png"><img src="research-factory.png" alt="Architecture diagram of the research factory in thirteen layers: orchestration, library acquisition, search, content lanes, release pipeline, GitHub and Vercel, security, language tools, storage and cloud, then detail views of the orchestrator, communication chain, library services and audio creation." width="4212" height="6648" loading="lazy"></a>
+<figcaption>Open the image for full resolution. Arrows show the main flow of work and data. Layers 10 to 13 zoom in on the parts that are unusual.</figcaption>
+</figure>
+
+<h2>How it works, layer by layer</h2>
+
+<h3 class="l1"><span class="n">1</span>Orchestration</h3>
+<p>The owner talks to one agent, the chief, through a project thread. The chief is a long-running Claude session working toward a written goal. It runs thirteen lane leads (notes, books, definitions, new texts, library, infrastructure, the two reader interfaces, the status board, CriticalGNT grammar, release and two canon lanes), each a long-running session with its own goal. Leads launch short-lived workers for the actual writing and checking. Model roles are fixed: Fable designs and audits processes, Opus leads and judges, Sonnet does the work, Haiku handles file utilities.</p>
+<p>No worker role scales until it passes a launch gate. Each role needs a card (role, method, standards, worked examples), a benchmark of ten or more items scored at 70% or better, and an independent audit.</p>
+
+<h3 class="l2"><span class="n">2</span>Library acquisition</h3>
+<p>Every claim in a note rests on a source the agent opened, so the library comes first. Any agent requests a work with one command. A zero-token service tries the cheapest legitimate route first: something we already hold, then open copies and lending at the Internet Archive, then the universities' licensed e-resources. Access is strictly paced, and the agents never handle credentials. A filing tool checks that the file is the right work and complete before it enters the collection. Every page then goes through one shared OCR queue.</p>
+
+<h3 class="l3"><span class="n">3</span>Search and reference</h3>
+<p>Agents read from an open shelf instead of a cut-down packet. They can search what we hold by passage, lemma or topic, open any page, look up whole lexicon entries, and request anything missing. The Alexandria catalogue indexes about 6,500 files. Its full-text index covers 975,000 pages and 1.96 million verse references. The reference works are the current standard ones: BDAG, Lampe, Crum, Sokoloff, Leslau, the Cambridge Grammar of Classical Greek, and the major commentary series.</p>
+
+<h3 class="l4"><span class="n">4</span>Content lanes</h3>
+<p>Each lane runs the same loop. A Sonnet writer drafts from sources it opened in the run and quotes what it attributes. Two independent Opus judges read the whole draft against the note standards. Measured gates then compare it with a floor, the published notes on Matthew 1: a unit must beat that chapter's depth, citation count and range of modern scholarship. Only work that passes every check goes to the ship queue.</p>
+
+<h3 class="l5"><span class="n">5</span>Release pipeline</h3>
+<p>Passed work ships in small increments, about every 30 minutes. A ship loop collects up to twelve ready units, runs the gates again, rebuilds only the data that changed, commits, uploads only new files and promotes the release. Live checks then compare the site against the build manifest, and any failure rolls back automatically. Content, code and interface changes each have their own path, so an interface fix does not wait for a data build.</p>
+
+<h3 class="l6"><span class="n">6</span>GitHub, CI/CD and Vercel</h3>
+<p>The repositories live on GitHub. Production deployments are accepted only from the main branch, and a ruleset protects that branch. GitHub Actions build interface releases on top of the live data and run the interface test suite before promotion. After each content release they also run a verification pass. Vercel hosts both sites with preview and production deployments, file deduplication and one-step rollback.</p>
+
+<h3 class="l7"><span class="n">7</span>Edge and security</h3>
+<ul>
+<li>The sites sit behind Vercel's platform DDoS protection and a firewall rule that bans heavy scrapers.</li>
+<li>Release checks reach production through a secret header. Any bypass for our own checks is temporary, removed afterwards and confirmed gone.</li>
+<li>Deploy tokens are environment secrets. Licensed files never enter a repository, and a pre-release scan blocks local paths from reaching the public data.</li>
+<li>Agents run under permission checks, stop only processes they started, and never put credentials in prompts or URLs.</li>
+<li>Cloud workers read the library vault read-only, receive keys only in memory, and never receive library credentials.</li>
+</ul>
+
+<h3 class="l8"><span class="n">8</span>Language tools</h3>
+<p>Each critical text is tokenised, lemmatised, tagged and parsed with language-specific tools: Stanza, Morpheus and Coptic Scriptorium, plus SEDRA for Syriac and dedicated modules for Ge'ez and Arabic. Words are aligned with the English translation. The build turns this into search, lemma pages, syntax views and a word popup. A separate definitions pipeline drafts a definition for every lemma from whole lexicon entries and every passage where the word occurs. Each definition is verified and judged before the build uses it.</p>
+
+<h3 class="l9"><span class="n">9</span>Storage and cloud bursts</h3>
+<p>Everything scholarly lives on a 4 TB external SSD. The Mac's internal disk keeps the operating system, swap and temporary files. A throttled, resumable sync copies the 72 GB library to a private cloud vault. When OCR backs up, a burst starts spot VMs on Google Cloud Batch, but only for languages where cloud OCR has been certified to match the Mac (English, Latin and Greek). Results are hash-checked on the way back, and the cluster scales to zero. Spending has a monthly hard cap and a per-burst cap.</p>
+
+<h3 class="l10"><span class="n">10</span>The orchestrator</h3>
+<p>A small local service, <code>orchd</code>, keeps every lead running as a streaming Claude session and holds its input. A message to a lead arrives as a new turn while the lead is working, so nobody has to wait for a lead to finish before redirecting it. Leads run in their own process groups and survive a restart of the service. Every event is logged to disk, which also feeds a live status board.</p>
+
+<h3 class="l11"><span class="n">11</span>The communication chain</h3>
+<p>One path runs down and back up: owner, project thread, chief, leads, workers. Each hop is a live message. Workers report one line to their own lead, leads report shipped, blocked or next to the chief, and the chief reports to the owner only what needs attention. Side channels carry tool faults to the library lead, requests to the library runner's mailbox, a one-line decision log, and a list of items waiting on the owner.</p>
+
+<h3 class="l12"><span class="n">12</span>Library services</h3>
+<p>Inside the library runner, the order is fixed and cheapest first: held check, Internet Archive, the licence check through the library link resolver (which costs no page loads), then the publisher platforms. Every access counts against daily caps, and any warning pauses that source for 24 hours. A night run works through priority lists: reference lexica first, then works blocking a book. New files are filed, OCRed, indexed and added to the catalogue, which agents query through one API.</p>
+
+<h3 class="l13"><span class="n">13</span>Audio</h3>
+<p>The readers can speak a passage, or a single word, in a reconstructed historical pronunciation: Erasmian Greek, Restored Latin, Sahidic Coptic, and conventions for Syriac, Hebrew, Ge'ez, Arabic and Armenian. Each language has a module that turns every word into IPA. A blind audit of 100 sampled words checks the module first. Rendering estimates the cost before spending anything. It renders one sentence, then ten, then the whole text, and an independent checker must pass each stage. The checker measures loudness, clicks, cuts, pauses and pitch, scores naturalness with DNSMOS and UTMOS, and runs phoneme recognisers against the expected IPA. A human listener has the final say, and synthetic-sounding voices are rejected. Word clips are then cut, aligned to the reader's token ids and published, so playback highlights each word as it is spoken.</p>
+
+<footer>
+<p>Built and maintained by <a href="https://github.com/trwilcoxson">Tim Wilcoxson</a>. Diagram and text reflect the factory as of 10 December 2026. The project repositories are private.</p>
+</footer>
+</div>
+</body>
+</html>
