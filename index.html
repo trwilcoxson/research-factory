@@ -71,15 +71,15 @@ section{margin-top:48px}
 <figcaption>Open the image for full resolution (<a href="overview.svg">SVG</a>).</figcaption></figure>
 <h2>Drill-downs</h2>
 <ol class="toc">
-<li><a href="#agents">Agent team and direction</a></li>
+<li><a href="#agents">Agent team and direction</a></li><li><a href="#bus">Orchestrator and communication</a></li>
 <li><a href="#library">Library and search</a></li>
 <li><a href="#provenance">Provenance and validation</a></li>
 <li><a href="#production">Production and release</a></li>
 <li><a href="#language">Language and audio</a></li>
 <li><a href="#storage">Storage, machine and cloud</a></li>
 </ol>
-<section id="agents"><h3 class="dd"><span class="n">1</span>Agent team and direction</h3><p>Who steers the work, how the agents talk to each other, which provider does what, and the guardrails no agent may cross.</p>
-<figure><a class="diagram" href="dd-agents.png"><img src="dd-agents.png" alt="Drill-down diagram: Agent team and direction." width="3280" height="6710" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-agents.svg">SVG</a>).</figcaption></figure>
+<section id="agents"><h3 class="dd"><span class="n">1</span>Agent team and direction</h3><p>Who steers the work, which provider does what, and the guardrails no agent may cross.</p>
+<figure><a class="diagram" href="dd-agents.png"><img src="dd-agents.png" alt="Drill-down diagram: Agent team and direction." width="3280" height="4082" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-agents.svg">SVG</a>).</figcaption></figure>
 <h4>Agent architecture</h4>
 <p>The factory is an orchestrator of orchestrators, run as a production line with clear roles:</p>
 <ul>
@@ -108,12 +108,12 @@ section{margin-top:48px}
 <li><b>Hold points</b>: accounts, secrets, settings and outward-facing steps wait for the business owner, and nothing ships below the floor.</li>
 <li><b>Feedback</b>: a live board and a report from the chief after each release. A low pass rate is treated as a fault in the agent's context: the context is fixed and the benchmark rerun.</li>
 </ul>
-<h4>The orchestrator</h4>
+</section><section id="bus"><h3 class="dd"><span class="n">2</span>Orchestrator and communication</h3><p>How one Mac runs the long-lived lead sessions as a team, and how every message travels between Tim, the product owner, the chief, the leads and the workers.</p><figure><a class="diagram" href="dd-bus.png"><img src="dd-bus.png" alt="Drill-down diagram: Orchestrator and communication." width="3280" height="2924" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-bus.svg">SVG</a>).</figcaption></figure><h4>The orchestrator</h4>
 <p>A small local service, <code>orchd</code>, keeps every lead running as a streaming Claude session and holds its input. A message to a lead arrives as a new turn while the lead is working, so nobody has to wait for a lead to finish before redirecting it. Leads run in their own process groups and survive a restart of the service. Every event is logged to disk, which also feeds a live status board.</p>
 <h4>The communication chain</h4>
 <p>One path runs down and back up: owner, project thread, chief, leads, workers. Each hop is a live message. Workers report one line to their own lead, leads report shipped, blocked or next to the chief, and the chief reports to the owner only what needs attention. Side channels carry tool faults to the library lead, requests to the library runner's mailbox, a one-line decision log, and a list of items waiting on the owner.</p>
 </section>
-<section id="library"><h3 class="dd"><span class="n">2</span>Library and search</h3><p>How a needed book or article becomes a filed, verified, searchable work, with no AI model in the loop, and what every agent reads from.</p>
+<section id="library"><h3 class="dd"><span class="n">3</span>Library and search</h3><p>How a needed book or article becomes a filed, verified, searchable work, with no AI model in the loop, and what every agent reads from.</p>
 <figure><a class="diagram" href="dd-library.png"><img src="dd-library.png" alt="Drill-down diagram: Library and search." width="3280" height="4120" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-library.svg">SVG</a>).</figcaption></figure>
 <h4>Library acquisition</h4>
 <p>Every claim in a note rests on a source the agent opened, so the library comes first. Any agent requests a work with one command. A zero-token service tries the cheapest legitimate route first: something we already hold, then open copies and lending at the Internet Archive, then the universities' licensed e-resources. Access is strictly paced, and the agents never handle credentials. A filing tool checks that the file is the right work and complete before it enters the collection. Every page then goes through one shared OCR queue.</p>
@@ -122,7 +122,7 @@ section{margin-top:48px}
 <h4>Search and reference</h4>
 <p>Agents read from an open shelf instead of a cut-down packet. They can search what we hold by passage, lemma or topic, open any page, look up whole lexicon entries, and request anything missing. The Alexandria catalogue indexes about 6,500 files. Its full-text index covers 975,000 pages and 1.96 million verse references. The reference works are the current standard ones: BDAG, Lampe, Crum, Sokoloff, Leslau, the Cambridge Grammar of Classical Greek, and the major commentary series.</p>
 </section>
-<section id="provenance"><h3 class="dd"><span class="n">3</span>Provenance and validation</h3><p>How every claim stays tied to a page we hold, and how an agent or a person checks it.</p>
+<section id="provenance"><h3 class="dd"><span class="n">4</span>Provenance and validation</h3><p>How every claim stays tied to a page we hold, and how an agent or a person checks it.</p>
 <figure><a class="diagram" href="dd-provenance.png"><img src="dd-provenance.png" alt="Drill-down diagram: Provenance and validation." width="3280" height="1736" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-provenance.svg">SVG</a>).</figcaption></figure>
 <h4>Provenance and validation</h4>
 <p>Every claim in a note points to a page we hold, so an agent or a person can check it in seconds.</p>
@@ -136,7 +136,7 @@ section{margin-top:48px}
 <li><b>Readers see the evidence too.</b> Each cited claim has a popup naming the work, the page and what it supports, and unreviewed citations are marked as drafts.</li>
 </ul>
 </section>
-<section id="production"><h3 class="dd"><span class="n">4</span>Production and release</h3><p>How notes and texts are written, judged and gated, then shipped in small increments to the edge.</p>
+<section id="production"><h3 class="dd"><span class="n">5</span>Production and release</h3><p>How notes and texts are written, judged and gated, then shipped in small increments to the edge.</p>
 <figure><a class="diagram" href="dd-production.png"><img src="dd-production.png" alt="Drill-down diagram: Production and release." width="3280" height="4350" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-production.svg">SVG</a>).</figcaption></figure>
 <h4>Content lanes</h4>
 <p>Each lane runs the same loop. A Sonnet writer drafts from sources it opened in the run and quotes what it attributes. Two independent Opus judges read the whole draft against the note standards. Measured gates then compare it with a floor, the published notes on Matthew 1: a unit must beat that chapter's depth, citation count and range of modern scholarship. Only work that passes every check goes to the ship queue.</p>
@@ -153,14 +153,14 @@ section{margin-top:48px}
 <li>Cloud workers read the library vault read-only, receive keys only in memory, and never receive library credentials.</li>
 </ul>
 </section>
-<section id="language"><h3 class="dd"><span class="n">5</span>Language and audio</h3><p>The word layer under every text, and reconstructed historical pronunciation.</p>
+<section id="language"><h3 class="dd"><span class="n">6</span>Language and audio</h3><p>The word layer under every text, and reconstructed historical pronunciation.</p>
 <figure><a class="diagram" href="dd-language.png"><img src="dd-language.png" alt="Drill-down diagram: Language and audio." width="3280" height="2676" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-language.svg">SVG</a>).</figcaption></figure>
 <h4>Language tools</h4>
 <p>Each critical text is tokenised, lemmatised, tagged and parsed with language-specific tools: Stanza, Morpheus and Coptic Scriptorium, plus SEDRA for Syriac and dedicated modules for Ge'ez and Arabic. Words are aligned with the English translation. The build turns this into search, lemma pages, syntax views and a word popup. A separate definitions pipeline drafts a definition for every lemma from whole lexicon entries and every passage where the word occurs. Each definition is verified and judged before the build uses it.</p>
 <h4>Audio</h4>
 <p>The readers can speak a passage, or a single word, in a reconstructed historical pronunciation: Erasmian Greek, Restored Latin, Sahidic Coptic, and conventions for Syriac, Hebrew, Ge'ez, Arabic and Armenian. Each language has a module that turns every word into IPA. A blind audit of 100 sampled words checks the module first. Rendering estimates the cost before spending anything. It renders one sentence, then ten, then the whole text, and an independent checker must pass each stage. The checker measures loudness, clicks, cuts, pauses and pitch, scores naturalness with DNSMOS and UTMOS, and runs phoneme recognisers against the expected IPA. A human listener has the final say, and synthetic-sounding voices are rejected. The voice chosen on 10 December is Google Chirp 3 HD (Aoede), with our IPA given as a custom pronunciation for each word, so the same route serves single words and continuous reading. Word clips are then cut, aligned to the reader's token ids and published, so playback highlights each word as it is spoken.</p>
 </section>
-<section id="storage"><h3 class="dd"><span class="n">6</span>Storage, machine and cloud</h3><p>Local first on one Mac and an external drive; the cloud scales to zero.</p>
+<section id="storage"><h3 class="dd"><span class="n">7</span>Storage, machine and cloud</h3><p>Local first on one Mac and an external drive; the cloud scales to zero.</p>
 <figure><a class="diagram" href="dd-storage.png"><img src="dd-storage.png" alt="Drill-down diagram: Storage, machine and cloud." width="3280" height="1908" loading="lazy"></a><figcaption>Open for full resolution (<a href="dd-storage.svg">SVG</a>).</figcaption></figure>
 <h4>Storage and cloud bursts</h4>
 <p>Everything scholarly lives on a 4 TB external SSD. The Mac's internal disk keeps the operating system, swap and temporary files. A throttled, resumable sync copies the 72 GB library to a private cloud vault. When OCR backs up, a burst starts spot VMs on Google Cloud Batch, but only for languages where cloud OCR has been certified to match the Mac (English, Latin and Greek). Results are hash-checked on the way back, and the cluster scales to zero. Spending has a monthly hard cap and a per-burst cap. The cloud orchestrator (<code>lab_burst.py</code>, from the research lab orchestrator repository) runs on the Mac. It estimates and submits Google Cloud Batch jobs, one task per OCR shard, tracks each job, and pulls the results back. It refuses any job whose worker image has not passed its accuracy canary, and every returned page must match the manifest hash before it enters the shared OCR cache.</p>
