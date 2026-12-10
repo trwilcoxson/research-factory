@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 2620" width="1640" height="2620" role="img" aria-label="Agent team and direction"><rect width="1640" height="2620" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.tt{font-family:"Space Grotesk",Inter,sans-serif;font-size:32px;font-weight:700;fill:#0F172A}
+.st{font-size:16px;fill:#475569}.lt{font-size:17px;font-weight:700}.ls{font-size:13px;fill:#475569}
+.cn{font-size:15px;font-weight:600;fill:#0F172A}.cs{font-size:13px;fill:#475569}
+.al{font-size:12px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="2132" width="1544" height="440" rx="14" fill="#EEF2F9" stroke="#2F5DA8" stroke-opacity=".35"/><rect x="48" y="2150" width="5" height="30" rx="2" fill="#2F5DA8"/><text x="72" y="2164" class="lt" fill="#2F5DA8">The communication chain</text><text x="72" y="2184" class="ls">One clean path up and down; every hop is a live message</text>
+
+<rect x="48" y="1646" width="1544" height="458" rx="14" fill="#EEF2F9" stroke="#2F5DA8" stroke-opacity=".35"/><rect x="48" y="1664" width="5" height="30" rx="2" fill="#2F5DA8"/><text x="72" y="1678" class="lt" fill="#2F5DA8">The orchestrator (orchd)</text><text x="72" y="1698" class="ls">How one Mac runs 15 long-lived Claude sessions as a team</text>
+
+<rect x="48" y="1140" width="1544" height="478" rx="14" fill="#FBF3E6" stroke="#9A5B00" stroke-opacity=".35"/><rect x="48" y="1158" width="5" height="30" rx="2" fill="#9A5B00"/><text x="72" y="1172" class="lt" fill="#9A5B00">Direction and guardrails</text><text x="72" y="1192" class="ls">How the project is steered and what no agent may cross</text>
+
+<rect x="48" y="634" width="1544" height="478" rx="14" fill="#F4F1FA" stroke="#5B3FA0" stroke-opacity=".35"/><rect x="48" y="652" width="5" height="30" rx="2" fill="#5B3FA0"/><text x="72" y="666" class="lt" fill="#5B3FA0">Agent providers</text><text x="72" y="686" class="ls">Three AI providers under one policy, one bus and one set of rules</text>
+
+<rect x="48" y="128" width="1544" height="478" rx="14" fill="#EEF2F9" stroke="#2F5DA8" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#2F5DA8"/><text x="72" y="160" class="lt" fill="#2F5DA8">Agent architecture</text><text x="72" y="180" class="ls">Orchestrator of orchestrators: business owner, product owner, lead orchestrator, lane leads, workers</text>
+
+<text x="48" y="62" class="tt">Agent team and direction</text>
+<text x="48" y="92" class="st">Who steers the work, how agents talk and which providers do what</text>
+<rect x="72.0" y="198" width="264.0" height="186" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="136.0" y="228" class="cn">Tim, business owner</text>
+<text x="136.0" y="250" class="cs">Sets direction, priorities</text>
+<text x="136.0" y="268" class="cs">and the quality bar</text>
+<text x="136.0" y="286" class="cs">Approves accounts, spend,</text>
+<text x="136.0" y="304" class="cs">outward steps</text>
+<rect x="380.0" y="198" width="264.0" height="186" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="228" class="cn">Product owner (Claude)</text>
+<text x="444.0" y="250" class="cs">Tim&#x27;s project thread</text>
+<text x="444.0" y="268" class="cs">Owns goals, backlog and</text>
+<text x="444.0" y="286" class="cs">rules</text>
+<text x="444.0" y="304" class="cs">Speaks on the bus as</text>
+<text x="444.0" y="322" class="cs">&quot;owner&quot;</text>
+<rect x="688.0" y="198" width="264.0" height="186" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="228" class="cn">Chief, lead</text>
+<text x="752.0" y="248" class="cn">orchestrator</text>
+<text x="752.0" y="270" class="cs">Headless Opus under /goal</text>
+<text x="752.0" y="288" class="cs">Writes each lead&#x27;s goal</text>
+<text x="752.0" y="306" class="cs">Routes, unblocks, reports</text>
+<text x="752.0" y="324" class="cs">up</text>
+<rect x="996.0" y="198" width="264.0" height="186" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="1060.0" y="228" class="cn">orchd live bus :4790</text>
+<text x="1060.0" y="250" class="cs">Holds each lead&#x27;s stdin</text>
+<text x="1060.0" y="268" class="cs">orchctl send = a new user</text>
+<text x="1060.0" y="286" class="cs">turn</text>
+<text x="1060.0" y="304" class="cs">events.jsonl per lead;</text>
+<text x="1060.0" y="322" class="cs">inbox files</text>
+<rect x="1304.0" y="198" width="264.0" height="186" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="214" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1326.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1368.0" y="228" class="cn">13 dev leads</text>
+<text x="1368.0" y="250" class="cs">claude -p /goal, one per</text>
+<text x="1368.0" y="268" class="cs">lane</text>
+<text x="1368.0" y="286" class="cs">notes, books, defs, ingest,</text>
+<text x="1368.0" y="304" class="cs">library, infra, nta-ui,</text>
+<text x="1368.0" y="322" class="cs">dash, gnt, cgnt-rel,</text>
+<text x="1368.0" y="340" class="cs">cgnt-ui, canon-a, canon-b</text>
+<text x="1368.0" y="358" class="cs">(+ cloud)</text>
+<rect x="72.0" y="424" width="264.0" height="152" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="440" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,448) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="136.0" y="454" class="cn">Workers</text>
+<text x="136.0" y="474" class="cn">(tools/cx-claude)</text>
+<text x="136.0" y="496" class="cs">Sonnet executes</text>
+<text x="136.0" y="514" class="cs">Opus judges and reviews</text>
+<text x="136.0" y="532" class="cs">Fable designs and audits</text>
+<text x="136.0" y="550" class="cs">Report up with orchctl</text>
+<rect x="380.0" y="424" width="264.0" height="152" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="440" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,448) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="444.0" y="454" class="cn">Launch gate</text>
+<text x="444.0" y="476" class="cs">Role card per worker role</text>
+<text x="444.0" y="494" class="cs">role_gate.py preflight</text>
+<text x="444.0" y="512" class="cs">10-item benchmark, floor</text>
+<text x="444.0" y="530" class="cs">70%</text>
+<text x="444.0" y="548" class="cs">Fable audit before scale</text>
+<rect x="688.0" y="424" width="264.0" height="152" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="440" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,448) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 15v-3M11 15V9M15 15v-5M19 15v-2" transform="translate(-1,0)"/></g>
+<text x="752.0" y="454" class="cn">dash board :4791</text>
+<text x="752.0" y="476" class="cs">Live deploys, release step,</text>
+<text x="752.0" y="494" class="cs">ships per lane, blockers</text>
+<text x="752.0" y="512" class="cs">Reads orch state and files</text>
+<text x="752.0" y="530" class="cs">only</text>
+<rect x="996.0" y="424" width="264.0" height="152" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="440" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,448) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1060.0" y="454" class="cn">Machine guards</text>
+<text x="1060.0" y="476" class="cs">buildlock heavy and light</text>
+<text x="1060.0" y="494" class="cs">slots</text>
+<text x="1060.0" y="512" class="cs">BUILD_WINDOW during</text>
+<text x="1060.0" y="530" class="cs">releases</text>
+<text x="1060.0" y="548" class="cs">machine.py memory gate</text>
+<rect x="72.0" y="704" width="264.0" height="188" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="720" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(94.0,728) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="136.0" y="734" class="cn">Anthropic Claude</text>
+<text x="136.0" y="756" class="cs">Every lead and the chief</text>
+<text x="136.0" y="774" class="cs">Fable designs and audits</text>
+<text x="136.0" y="792" class="cs">Opus leads and judges</text>
+<text x="136.0" y="810" class="cs">Sonnet writes; Haiku</text>
+<text x="136.0" y="828" class="cs">utility</text>
+<rect x="380.0" y="704" width="264.0" height="188" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="720" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(402.0,728) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="734" class="cn">Claude Code</text>
+<text x="444.0" y="756" class="cs">Headless claude -p /goal</text>
+<text x="444.0" y="774" class="cs">leads</text>
+<text x="444.0" y="792" class="cs">Workers via tools/cx-claude</text>
+<text x="444.0" y="810" class="cs">Account guard on every</text>
+<text x="444.0" y="828" class="cs">launch</text>
+<rect x="688.0" y="704" width="264.0" height="188" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="720" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(710.0,728) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="734" class="cn">OpenAI Codex</text>
+<text x="752.0" y="756" class="cs">codex exec via tools/cx</text>
+<text x="752.0" y="774" class="cs">One fresh task per packet,</text>
+<text x="752.0" y="792" class="cs">output to a declared folder</text>
+<text x="752.0" y="810" class="cs">Used for bounded jobs, e.g.</text>
+<text x="752.0" y="828" class="cs">audio production batches</text>
+<rect x="996.0" y="704" width="264.0" height="188" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="720" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(1018.0,728) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1060.0" y="734" class="cn">Antigravity (Google</text>
+<text x="1060.0" y="754" class="cn">Gemini)</text>
+<text x="1060.0" y="776" class="cs">agy built and runs the</text>
+<text x="1060.0" y="794" class="cs">library runner, Chrome</text>
+<text x="1060.0" y="812" class="cs">bridge, Alexandria and</text>
+<text x="1060.0" y="830" class="cs">libfind</text>
+<text x="1060.0" y="848" class="cs">Takes tool requests by</text>
+<text x="1060.0" y="866" class="cs">mailbox</text>
+<rect x="1304.0" y="704" width="264.0" height="188" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="720" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(1326.0,728) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1368.0" y="734" class="cn">Gemini jobs (tools/gm)</text>
+<text x="1368.0" y="756" class="cs">Headless single jobs</text>
+<text x="1368.0" y="774" class="cs">Second opinions, e.g. audio</text>
+<text x="1368.0" y="792" class="cs">listening checks</text>
+<rect x="72.0" y="932" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="948" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(94.0,956) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="136.0" y="962" class="cn">One policy for all</text>
+<text x="136.0" y="984" class="cs">AGENT_POLICY.md: thin</text>
+<text x="136.0" y="1002" class="cs">coordinator, fresh bounded</text>
+<text x="136.0" y="1020" class="cs">workers</text>
+<text x="136.0" y="1038" class="cs">Same rule files for every</text>
+<text x="136.0" y="1056" class="cs">provider</text>
+<rect x="380.0" y="932" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="948" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(402.0,956) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="962" class="cn">Shared channels</text>
+<text x="444.0" y="984" class="cs">orchd bus for every lead</text>
+<text x="444.0" y="1002" class="cs">SQLite mailbox for agy</text>
+<text x="444.0" y="1020" class="cs">Logs: codex_log, gemini_log</text>
+<rect x="688.0" y="932" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="948" width="38" height="38" rx="8" fill="#5B3FA0"/>
+<g transform="translate(710.0,956) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="962" class="cn">Current mix</text>
+<text x="752.0" y="984" class="cs">Claude runs the lanes</text>
+<text x="752.0" y="1002" class="cs">agy model work paused since</text>
+<text x="752.0" y="1020" class="cs">10 Dec 01:16 (credits); its</text>
+<text x="752.0" y="1038" class="cs">services run on</text>
+<rect x="72.0" y="1210" width="264.0" height="170" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1226" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(94.0,1234) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="136.0" y="1240" class="cn">Business owner sets</text>
+<text x="136.0" y="1260" class="cn">direction</text>
+<text x="136.0" y="1282" class="cs">Priorities: gospels and</text>
+<text x="136.0" y="1300" class="cs">infancy first, then</text>
+<text x="136.0" y="1318" class="cs">apocalypses</text>
+<text x="136.0" y="1336" class="cs">Bar: beat Thomas and</text>
+<text x="136.0" y="1354" class="cs">Matthew 1</text>
+<rect x="380.0" y="1210" width="264.0" height="170" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1226" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(402.0,1234) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="1240" class="cn">Product owner shapes</text>
+<text x="444.0" y="1260" class="cn">it</text>
+<text x="444.0" y="1282" class="cs">CURRENT_GOAL.md and backlog</text>
+<text x="444.0" y="1300" class="cs">Turns each instruction into</text>
+<text x="444.0" y="1318" class="cs">a durable rule</text>
+<rect x="688.0" y="1210" width="264.0" height="170" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1226" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(710.0,1234) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="1240" class="cn">Chief sets lane goals</text>
+<text x="752.0" y="1262" class="cs">Finish line, gates and</text>
+<text x="752.0" y="1280" class="cs">report rules per lead</text>
+<text x="752.0" y="1298" class="cs">Reassigns as lanes finish</text>
+<rect x="996.0" y="1210" width="264.0" height="170" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1226" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(1018.0,1234) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1060.0" y="1240" class="cn">Binding rule files</text>
+<text x="1060.0" y="1262" class="cs">CONTEXT_ENGINEERING,</text>
+<text x="1060.0" y="1280" class="cs">NOTE_STANDARDS</text>
+<text x="1060.0" y="1298" class="cs">DEPLOY_RULES,</text>
+<text x="1060.0" y="1316" class="cs">LIBRARY_ACCESS</text>
+<text x="1060.0" y="1334" class="cs">ARCHITECTURE.md, the</text>
+<text x="1060.0" y="1352" class="cs">charter</text>
+<rect x="1304.0" y="1210" width="264.0" height="170" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="1226" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(1326.0,1234) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1368.0" y="1240" class="cn">Quality gates</text>
+<text x="1368.0" y="1262" class="cs">Role card, benchmark at</text>
+<text x="1368.0" y="1280" class="cs">70%+, Fable audit</text>
+<text x="1368.0" y="1298" class="cs">Two Opus judges</text>
+<text x="1368.0" y="1316" class="cs">Floor gate; zero-error bar</text>
+<rect x="72.0" y="1420" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1436" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(94.0,1444) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g>
+<text x="136.0" y="1450" class="cn">Spend and machine</text>
+<text x="136.0" y="1472" class="cs">Model by role</text>
+<text x="136.0" y="1490" class="cs">buildlock; memory governor</text>
+<text x="136.0" y="1508" class="cs">holds workers</text>
+<text x="136.0" y="1526" class="cs">Cloud caps per month and</text>
+<text x="136.0" y="1544" class="cs">burst</text>
+<rect x="380.0" y="1420" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1436" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(402.0,1444) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="444.0" y="1450" class="cn">Access and safety</text>
+<text x="444.0" y="1472" class="cs">No ILL or scans; paced</text>
+<text x="444.0" y="1490" class="cs">library access</text>
+<text x="444.0" y="1508" class="cs">No credentials; licensed</text>
+<text x="444.0" y="1526" class="cs">files out of git</text>
+<text x="444.0" y="1544" class="cs">Kill only your own</text>
+<text x="444.0" y="1562" class="cs">processes</text>
+<rect x="688.0" y="1420" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1436" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(710.0,1444) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="752.0" y="1450" class="cn">Hold points</text>
+<text x="752.0" y="1472" class="cs">Tim approves accounts,</text>
+<text x="752.0" y="1490" class="cs">secrets, settings and</text>
+<text x="752.0" y="1508" class="cs">outward steps</text>
+<text x="752.0" y="1526" class="cs">Nothing ships below the</text>
+<text x="752.0" y="1544" class="cs">floor</text>
+<rect x="996.0" y="1420" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1436" width="38" height="38" rx="8" fill="#9A5B00"/>
+<g transform="translate(1018.0,1444) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1060.0" y="1450" class="cn">Feedback</text>
+<text x="1060.0" y="1472" class="cs">dash and chief reports each</text>
+<text x="1060.0" y="1490" class="cs">release</text>
+<text x="1060.0" y="1508" class="cs">Low pass rate = context</text>
+<text x="1060.0" y="1526" class="cs">fault; fix and rerun</text>
+<rect x="72.0" y="1716" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1732" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,1740) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></g>
+<text x="136.0" y="1746" class="cn">Goal files</text>
+<text x="136.0" y="1768" class="cs">orch/goals/&lt;lead&gt;-day1.md</text>
+<text x="136.0" y="1786" class="cs">The chief designs each one:</text>
+<text x="136.0" y="1804" class="cs">scope, finish line, gates,</text>
+<text x="136.0" y="1822" class="cs">report rules</text>
+<rect x="380.0" y="1716" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1732" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,1740) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h11v13a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2v-2h11v1a1 1 0 0 0 2 0V4"/><path d="M9 8h6M9 11h6"/></g>
+<text x="444.0" y="1746" class="cn">orchctl spawn</text>
+<text x="444.0" y="1768" class="cs">--cwd, --goal-file,</text>
+<text x="444.0" y="1786" class="cs">--model, --effort,</text>
+<text x="444.0" y="1804" class="cs">--charter</text>
+<text x="444.0" y="1822" class="cs">Resume by session id</text>
+<rect x="688.0" y="1716" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1732" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,1740) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="1746" class="cn">A lead process</text>
+<text x="752.0" y="1768" class="cs">claude -p --input-format</text>
+<text x="752.0" y="1786" class="cs">stream-json --output-format</text>
+<text x="752.0" y="1804" class="cs">stream-json</text>
+<text x="752.0" y="1822" class="cs">First line: /goal &lt;goal&gt;</text>
+<text x="752.0" y="1840" class="cs">Own process group: outlives</text>
+<text x="752.0" y="1858" class="cs">an orchd restart</text>
+<rect x="996.0" y="1716" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1732" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,1740) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="1060.0" y="1746" class="cn">orchd :4790</text>
+<text x="1060.0" y="1768" class="cs">Holds every lead&#x27;s stdin</text>
+<text x="1060.0" y="1786" class="cs">POST /send, /stop</text>
+<text x="1060.0" y="1804" class="cs">GET /status, /events,</text>
+<text x="1060.0" y="1822" class="cs">/inbox (long-poll)</text>
+<rect x="1304.0" y="1716" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="1732" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1326.0,1740) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="1368.0" y="1746" class="cn">A message</text>
+<text x="1368.0" y="1768" class="cs">To a running lead: written</text>
+<text x="1368.0" y="1786" class="cs">to its stdin, a new turn</text>
+<text x="1368.0" y="1804" class="cs">mid-run</text>
+<text x="1368.0" y="1822" class="cs">To &quot;all&quot;: every lead</text>
+<text x="1368.0" y="1840" class="cs">Other names: inbox file</text>
+<rect x="72.0" y="1924" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1940" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,1948) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
+<text x="136.0" y="1954" class="cn">State on disk</text>
+<text x="136.0" y="1976" class="cs">state/&lt;lead&gt;/events.jsonl</text>
+<text x="136.0" y="1994" class="cs">state/inbox/&lt;name&gt;.jsonl</text>
+<text x="136.0" y="2012" class="cs">Turns and cost per lead</text>
+<rect x="380.0" y="1924" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1940" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,1948) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="1954" class="cn">ORCH_NAME</text>
+<text x="444.0" y="1976" class="cs">orchd sets it in each lead</text>
+<text x="444.0" y="1994" class="cs">Workers inherit it, so</text>
+<text x="444.0" y="2012" class="cs">their reports reach their</text>
+<text x="444.0" y="2030" class="cs">own lead</text>
+<rect x="688.0" y="1924" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1940" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,1948) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="752.0" y="1954" class="cn">Account guard</text>
+<text x="752.0" y="1976" class="cs">cx-claude checks the CLI</text>
+<text x="752.0" y="1994" class="cs">org against the expected</text>
+<text x="752.0" y="2012" class="cs">org</text>
+<text x="752.0" y="2030" class="cs">orchd must start under the</text>
+<text x="752.0" y="2048" class="cs">right account</text>
+<rect x="996.0" y="1924" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1940" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,1948) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h11v13a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2v-2h11v1a1 1 0 0 0 2 0V4"/><path d="M9 8h6M9 11h6"/></g>
+<text x="1060.0" y="1954" class="cn">DEV_LEAD_CHARTER.md</text>
+<text x="1060.0" y="1976" class="cs">Tools and context rule,</text>
+<text x="1060.0" y="1994" class="cs">30-minute releases</text>
+<text x="1060.0" y="2012" class="cs">Faults to agy, cloud use</text>
+<text x="1060.0" y="2030" class="cs">Read by every lead</text>
+<rect x="72.0" y="2202" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="2218" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,2226) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="136.0" y="2232" class="cn">Tim</text>
+<text x="136.0" y="2254" class="cs">Writes in his project</text>
+<text x="136.0" y="2272" class="cs">thread</text>
+<text x="136.0" y="2290" class="cs">Approves outward steps and</text>
+<text x="136.0" y="2308" class="cs">choices only he can make</text>
+<rect x="380.0" y="2202" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="2218" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,2226) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="444.0" y="2232" class="cn">Product owner</text>
+<text x="444.0" y="2254" class="cs">Claude in Tim&#x27;s project</text>
+<text x="444.0" y="2272" class="cs">thread</text>
+<text x="444.0" y="2290" class="cs">orchctl send chief --from</text>
+<text x="444.0" y="2308" class="cs">owner</text>
+<text x="444.0" y="2326" class="cs">orchctl wait owner, then</text>
+<text x="444.0" y="2344" class="cs">posts the report</text>
+<rect x="688.0" y="2202" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="2218" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,2226) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="752.0" y="2232" class="cn">Chief</text>
+<text x="752.0" y="2254" class="cs">Decides, routes, unblocks</text>
+<text x="752.0" y="2272" class="cs">orchctl send owner for</text>
+<text x="752.0" y="2290" class="cs">anything Tim must know or</text>
+<text x="752.0" y="2308" class="cs">do</text>
+<rect x="996.0" y="2202" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="2218" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,2226) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1060.0" y="2232" class="cn">Leads</text>
+<text x="1060.0" y="2254" class="cs">orchctl send chief:</text>
+<text x="1060.0" y="2272" class="cs">shipped, blocked, next</text>
+<text x="1060.0" y="2290" class="cs">Lead to lead directly when</text>
+<text x="1060.0" y="2308" class="cs">work depends</text>
+<rect x="1304.0" y="2202" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="2218" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1326.0,2226) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1368.0" y="2232" class="cn">Workers</text>
+<text x="1368.0" y="2254" class="cs">orchctl send $ORCH_NAME</text>
+<text x="1368.0" y="2272" class="cs">One line at the end of each</text>
+<text x="1368.0" y="2290" class="cs">run</text>
+<rect x="72.0" y="2410" width="264.0" height="132" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="2426" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(94.0,2434) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="136.0" y="2440" class="cn">FAULT lines</text>
+<text x="136.0" y="2462" class="cs">Any lead to the library</text>
+<text x="136.0" y="2480" class="cs">lead</text>
+<text x="136.0" y="2498" class="cs">Tool or search fault with a</text>
+<text x="136.0" y="2516" class="cs">test case</text>
+<rect x="380.0" y="2410" width="264.0" height="132" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="2426" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(402.0,2434) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="444.0" y="2440" class="cn">agy mailbox</text>
+<text x="444.0" y="2462" class="cs">mailbox.py --to gemini</text>
+<text x="444.0" y="2480" class="cs">SQLite agent-mailbox;</text>
+<text x="444.0" y="2498" class="cs">replies to library</text>
+<rect x="688.0" y="2410" width="264.0" height="132" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="2426" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(710.0,2434) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 7l-4 5 4 5M17 7l4 5-4 5"/></g>
+<text x="752.0" y="2440" class="cn">COMMS.md</text>
+<text x="752.0" y="2462" class="cs">Decision log, one line each</text>
+<text x="752.0" y="2480" class="cs">LIVE lines feed dash</text>
+<rect x="996.0" y="2410" width="264.0" height="132" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="2426" width="38" height="38" rx="8" fill="#2F5DA8"/>
+<g transform="translate(1018.0,2434) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 15v-3M11 15V9M15 15v-5M19 15v-2" transform="translate(-1,0)"/></g>
+<text x="1060.0" y="2440" class="cn">MORNING.md</text>
+<text x="1060.0" y="2462" class="cs">Items waiting on Tim</text>
+<text x="1060.0" y="2480" class="cs">Settings, accounts, secrets</text>
+<path d="M336.0 291.0 L378.0 291.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 291.0 L686.0 291.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 291.0 L994.0 291.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 291.0 L1302.0 291.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1436.0 384.0 L1436.0 404.0 L204.0 404.0 L204.0 422.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 500.0 L378.0 500.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 1800.0 L378.0 1800.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 1800.0 L686.0 1800.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 1800.0 L994.0 1800.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 1800.0 L1302.0 1800.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1436.0 1884.0 L1436.0 1904.0 L204.0 1904.0 L204.0 1922.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 2286.0 L378.0 2286.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 2286.0 L686.0 2286.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 2286.0 L994.0 2286.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 2286.0 L1302.0 2286.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 2476.0 L378.0 2476.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 1295.0 L378.0 1295.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 1295.0 L686.0 1295.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 1295.0 L994.0 1295.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>

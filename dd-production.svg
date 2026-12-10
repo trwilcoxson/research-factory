@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1866" width="1640" height="1866" role="img" aria-label="Production and release"><rect width="1640" height="1866" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.tt{font-family:"Space Grotesk",Inter,sans-serif;font-size:32px;font-weight:700;fill:#0F172A}
+.st{font-size:16px;fill:#475569}.lt{font-size:17px;font-weight:700}.ls{font-size:13px;fill:#475569}
+.cn{font-size:15px;font-weight:600;fill:#0F172A}.cs{font-size:13px;fill:#475569}
+.al{font-size:12px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="1360" width="1544" height="458" rx="14" fill="#F9EDED" stroke="#A83A3A" stroke-opacity=".35"/><rect x="48" y="1378" width="5" height="30" rx="2" fill="#A83A3A"/><text x="72" y="1392" class="lt" fill="#A83A3A">Edge, sites and security</text><text x="72" y="1412" class="ls">Every guard on the path between the readers and our data</text>
+
+<rect x="48" y="1082" width="1544" height="250" rx="14" fill="#F3EFF8" stroke="#6B4BA8" stroke-opacity=".35"/><rect x="48" y="1100" width="5" height="30" rx="2" fill="#6B4BA8"/><text x="72" y="1114" class="lt" fill="#6B4BA8">GitHub and CI/CD, Vercel hosting</text><text x="72" y="1134" class="ls">GitHub Pro: environment production accepts main only</text>
+
+<rect x="48" y="596" width="1544" height="458" rx="14" fill="#F3EFF8" stroke="#6B4BA8" stroke-opacity=".35"/><rect x="48" y="614" width="5" height="30" rx="2" fill="#6B4BA8"/><text x="72" y="628" class="lt" fill="#6B4BA8">Release pipeline (NT-Apokryphen, on the Mac)</text><text x="72" y="648" class="ls">Continuous small increments, about every 30 minutes (DEPLOY_RULES.md)</text>
+
+<rect x="48" y="128" width="1544" height="440" rx="14" fill="#F8F1EA" stroke="#B5561B" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#B5561B"/><text x="72" y="160" class="lt" fill="#B5561B">Content production lanes</text><text x="72" y="180" class="ls">Sonnet writes, Opus judges, gates measure; passed work goes to the ship queue</text>
+
+<text x="48" y="62" class="tt">Production and release</text>
+<text x="48" y="92" class="st">Writers, judges and gates, then small releases to the edge</text>
+<rect x="72.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="228" class="cn">Floor and ceiling</text>
+<text x="136.0" y="250" class="cs">Resource stack per text:</text>
+<text x="136.0" y="268" class="cs">commentary, best edition,</text>
+<text x="136.0" y="286" class="cs">manuscript bibliography</text>
+<text x="136.0" y="304" class="cs">Floor = finished; ceiling =</text>
+<text x="136.0" y="322" class="cs">full scholarly edition</text>
+<rect x="380.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="444.0" y="228" class="cn">Ship queue</text>
+<text x="444.0" y="250" class="cs">work/pipeline/ship/&lt;unit&gt;/</text>
+<text x="444.0" y="268" class="cs">reviewed patch + REVIEW.md</text>
+<text x="444.0" y="286" class="cs">PASS</text>
+<text x="444.0" y="304" class="cs">CriticalGNT: candidates to</text>
+<text x="444.0" y="322" class="cs">cgnt-rel</text>
+<rect x="688.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(710.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="752.0" y="228" class="cn">Measured gates</text>
+<text x="752.0" y="250" class="cs">floor_gate: beat Matthew 1</text>
+<text x="752.0" y="268" class="cs">(347 words, 8.1 cites, 5.3</text>
+<text x="752.0" y="286" class="cs">works per sn note)</text>
+<text x="752.0" y="304" class="cs">note_type_gate, ingest_gate</text>
+<rect x="996.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1018.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1060.0" y="228" class="cn">Judges (Opus)</text>
+<text x="1060.0" y="250" class="cs">Two full reads, then verify</text>
+<text x="1060.0" y="268" class="cs">rounds</text>
+<text x="1060.0" y="286" class="cs">NOTE_STANDARDS rules 0-6</text>
+<text x="1060.0" y="304" class="cs">Zero-error bar</text>
+<rect x="1304.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1326.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1368.0" y="228" class="cn">Writers (Sonnet)</text>
+<text x="1368.0" y="250" class="cs">Draft from held sources</text>
+<text x="1368.0" y="268" class="cs">opened in the run</text>
+<text x="1368.0" y="286" class="cs">Quote what they attribute</text>
+<text x="1368.0" y="304" class="cs">cite_check before they stop</text>
+<rect x="72.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="404" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 12h18M8 4v8M13 12v8"/></g>
+<text x="136.0" y="418" class="cn">Charter and dossier</text>
+<text x="136.0" y="440" class="cs">Role, method, standards,</text>
+<text x="136.0" y="458" class="cs">examples</text>
+<text x="136.0" y="476" class="cs">Complete primary material</text>
+<text x="136.0" y="494" class="cs">on disk</text>
+<text x="136.0" y="512" class="cs">Shared notebook</text>
+<rect x="380.0" y="388" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="404" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="444.0" y="418" class="cn">Lanes</text>
+<text x="444.0" y="440" class="cs">Ingest: missing canon texts</text>
+<text x="444.0" y="458" class="cs">Notes, Definitions, Books</text>
+<text x="444.0" y="476" class="cs">(intros)</text>
+<text x="444.0" y="494" class="cs">CriticalGNT: gnt, canon-a,</text>
+<text x="444.0" y="512" class="cs">canon-b</text>
+<rect x="72.0" y="666" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="682" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(94.0,690) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="136.0" y="696" class="cn">Release types</text>
+<text x="136.0" y="718" class="cs">Content: data only, reuses</text>
+<text x="136.0" y="736" class="cs">the live app</text>
+<text x="136.0" y="754" class="cs">Code: svelte-check and vite</text>
+<text x="136.0" y="772" class="cs">UI fast lane: GitHub on</text>
+<text x="136.0" y="790" class="cs">live data</text>
+<rect x="380.0" y="666" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="682" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(402.0,690) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="444.0" y="696" class="cn">CriticalGNT path</text>
+<text x="444.0" y="718" class="cs">cgnt-rel builds each RC</text>
+<text x="444.0" y="736" class="cs">release_gate: 30 checks on</text>
+<text x="444.0" y="754" class="cs">local, preview, production</text>
+<text x="444.0" y="772" class="cs">Rollback by promote</text>
+<rect x="688.0" y="666" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="682" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(710.0,690) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="752.0" y="696" class="cn">ship_reviewed.py</text>
+<text x="752.0" y="718" class="cs">Ship loop, every 60 s</text>
+<text x="752.0" y="736" class="cs">Takes reviewed PASS units</text>
+<text x="752.0" y="754" class="cs">Up to 12 ready units travel</text>
+<text x="752.0" y="772" class="cs">together</text>
+<rect x="996.0" y="666" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="682" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(1018.0,690) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="1060.0" y="696" class="cn">new_release.py</text>
+<text x="1060.0" y="718" class="cs">Runs the gates per unit</text>
+<text x="1060.0" y="736" class="cs">Lane lock: one release at a</text>
+<text x="1060.0" y="754" class="cs">time</text>
+<text x="1060.0" y="772" class="cs">Writes work/r&lt;N&gt;-release/</text>
+<rect x="1304.0" y="666" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="682" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(1326.0,690) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g>
+<text x="1368.0" y="696" class="cn">chain.sh build</text>
+<text x="1368.0" y="718" class="cs">prep, stage (data build),</text>
+<text x="1368.0" y="736" class="cs">build</text>
+<text x="1368.0" y="754" class="cs">Fast path reuses the live</text>
+<text x="1368.0" y="772" class="cs">app</text>
+<text x="1368.0" y="790" class="cs">Under BUILD_WINDOW and</text>
+<text x="1368.0" y="808" class="cs">buildlock</text>
+<rect x="72.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="890" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(94.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 4-6 3-10.5 5"/></g>
+<text x="136.0" y="904" class="cn">accept, main-commit</text>
+<text x="136.0" y="926" class="cs">Three-way apply;</text>
+<text x="136.0" y="944" class="cs">rebase_union merges keyed</text>
+<text x="136.0" y="962" class="cs">bib JSON</text>
+<text x="136.0" y="980" class="cs">Tag, release branch, deploy</text>
+<text x="136.0" y="998" class="cs">log</text>
+<rect x="380.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="890" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(402.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="444.0" y="904" class="cn">publish</text>
+<text x="444.0" y="926" class="cs">Preflight private scans</text>
+<text x="444.0" y="944" class="cs">deploy.sh: per-file upload,</text>
+<text x="444.0" y="962" class="cs">Vercel sends only new files</text>
+<rect x="688.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="890" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(710.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></g>
+<text x="752.0" y="904" class="cn">live_sequence</text>
+<text x="752.0" y="926" class="cs">Bypass on, vercel promote</text>
+<text x="752.0" y="944" class="cs">Live checks against the</text>
+<text x="752.0" y="962" class="cs">manifest</text>
+<text x="752.0" y="980" class="cs">Rollback on failure; bypass</text>
+<text x="752.0" y="998" class="cs">off</text>
+<rect x="72.0" y="1152" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1168" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(94.0,1176) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="136.0" y="1182" class="cn">CriticalGNT deploy.yml</text>
+<text x="136.0" y="1204" class="cs">Branch ci/actions-vercel</text>
+<text x="136.0" y="1222" class="cs">UI fast lane on live data</text>
+<text x="136.0" y="1240" class="cs">Gates run on the Mac</text>
+<rect x="380.0" y="1152" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1168" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(402.0,1176) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="444.0" y="1182" class="cn">ui-release.yml</text>
+<text x="444.0" y="1204" class="cs">Builds the app at the</text>
+<text x="444.0" y="1222" class="cs">pushed commit on live data</text>
+<text x="444.0" y="1240" class="cs">Core UI suite, then promote</text>
+<text x="444.0" y="1258" class="cs">Rollback on failure</text>
+<rect x="688.0" y="1152" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1168" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(710.0,1176) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 4-6 3-10.5 5"/></g>
+<text x="752.0" y="1182" class="cn">GitHub repos</text>
+<text x="752.0" y="1204" class="cs">trwilcoxson/nt-apokryphen</text>
+<text x="752.0" y="1222" class="cs">and criticalgnt</text>
+<text x="752.0" y="1240" class="cs">Env production: main only</text>
+<text x="752.0" y="1258" class="cs">Ruleset blocks deleting</text>
+<text x="752.0" y="1276" class="cs">main</text>
+<rect x="996.0" y="1152" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1168" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(1018.0,1176) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></g>
+<text x="1060.0" y="1182" class="cn">release.yml</text>
+<text x="1060.0" y="1204" class="cs">upload, promote or verify</text>
+<text x="1060.0" y="1222" class="cs">ci-data-&lt;TAG&gt; delta of</text>
+<text x="1060.0" y="1240" class="cs">changed files</text>
+<text x="1060.0" y="1258" class="cs">CI verify after every</text>
+<text x="1060.0" y="1276" class="cs">release</text>
+<rect x="1304.0" y="1152" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="1168" width="38" height="38" rx="8" fill="#6B4BA8"/>
+<g transform="translate(1326.0,1176) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1368.0" y="1182" class="cn">Vercel</text>
+<text x="1368.0" y="1204" class="cs">Two projects, preview then</text>
+<text x="1368.0" y="1222" class="cs">production</text>
+<text x="1368.0" y="1240" class="cs">File dedup by hash</text>
+<text x="1368.0" y="1258" class="cs">Instant rollback by promote</text>
+<rect x="72.0" y="1430" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1446" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(94.0,1454) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="1460" class="cn">Agent safety</text>
+<text x="136.0" y="1482" class="cs">Auto-mode permission checks</text>
+<text x="136.0" y="1500" class="cs">Kill only processes you</text>
+<text x="136.0" y="1518" class="cs">started</text>
+<text x="136.0" y="1536" class="cs">No credentials in prompts</text>
+<text x="136.0" y="1554" class="cs">or URLs</text>
+<rect x="380.0" y="1430" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="1446" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(402.0,1454) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="444.0" y="1460" class="cn">Secrets and data</text>
+<text x="444.0" y="1482" class="cs">Deploy tokens held as</text>
+<text x="444.0" y="1500" class="cs">GitHub environment secrets</text>
+<text x="444.0" y="1518" class="cs">Licensed PDFs never in git</text>
+<text x="444.0" y="1536" class="cs">Preflight scans for local</text>
+<text x="444.0" y="1554" class="cs">paths</text>
+<rect x="688.0" y="1430" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="1446" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(710.0,1454) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.2 4.2 0 0 0 7 18z"/></g>
+<text x="752.0" y="1460" class="cn">Cloud isolation</text>
+<text x="752.0" y="1482" class="cs">Library vault read-only to</text>
+<text x="752.0" y="1500" class="cs">workers</text>
+<text x="752.0" y="1518" class="cs">Secret Manager keys in RAM</text>
+<text x="752.0" y="1536" class="cs">(/dev/shm) only</text>
+<text x="752.0" y="1554" class="cs">No library credentials in</text>
+<text x="752.0" y="1572" class="cs">the cloud</text>
+<rect x="996.0" y="1430" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="1446" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(1018.0,1454) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1060.0" y="1460" class="cn">Our own traffic</text>
+<text x="1060.0" y="1482" class="cs">Temporary bypass only for</text>
+<text x="1060.0" y="1500" class="cs">release checks</text>
+<text x="1060.0" y="1518" class="cs">Removed and confirmed after</text>
+<text x="1060.0" y="1536" class="cs">Heavy QA on local builds</text>
+<text x="1060.0" y="1554" class="cs">only</text>
+<rect x="1304.0" y="1430" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="1446" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(1326.0,1454) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="1368.0" y="1460" class="cn">Reader sites</text>
+<text x="1368.0" y="1482" class="cs">nt-apokryphen.org</text>
+<text x="1368.0" y="1500" class="cs">criticalgnt.org</text>
+<text x="1368.0" y="1518" class="cs">Svelte readers: text,</text>
+<text x="1368.0" y="1536" class="cs">apparatus, notes, word</text>
+<text x="1368.0" y="1554" class="cs">tools</text>
+<rect x="72.0" y="1638" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="1654" width="38" height="38" rx="8" fill="#A83A3A"/>
+<g transform="translate(94.0,1662) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="1668" class="cn">Vercel Firewall</text>
+<text x="136.0" y="1690" class="cs">Platform DDoS mitigation</text>
+<text x="136.0" y="1708" class="cs">&quot;Ban heavy data scrapers</text>
+<text x="136.0" y="1726" class="cs">(hourly)&quot;</text>
+<text x="136.0" y="1744" class="cs">Release checks admitted by</text>
+<text x="136.0" y="1762" class="cs">a secret header</text>
+<path d="M380.0 463.0 L338.0 463.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M204.0 388.0 L204.0 368.0 L1436.0 368.0 L1436.0 350.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1304.0 273.0 L1262.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M996.0 273.0 L954.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M688.0 273.0 L646.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 750.0 L994.0 750.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 750.0 L1302.0 750.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1436.0 834.0 L1436.0 854.0 L204.0 854.0 L204.0 872.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 949.0 L378.0 949.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 949.0 L686.0 949.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M688.0 1227.0 L646.0 1227.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 1227.0 L994.0 1227.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 1227.0 L1302.0 1227.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M204.0 1638.0 L204.0 1618.0 L1436.0 1618.0 L1436.0 1600.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>

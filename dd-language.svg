@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1102" width="1640" height="1102" role="img" aria-label="Language and audio"><rect width="1640" height="1102" fill="#FBFBFA"/><style>text{font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.tt{font-family:"Space Grotesk",Inter,sans-serif;font-size:32px;font-weight:700;fill:#0F172A}
+.st{font-size:16px;fill:#475569}.lt{font-size:17px;font-weight:700}.ls{font-size:13px;fill:#475569}
+.cn{font-size:15px;font-weight:600;fill:#0F172A}.cs{font-size:13px;fill:#475569}
+.al{font-size:12px;fill:#334155;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}</style><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect x="48" y="614" width="1544" height="440" rx="14" fill="#F8F1EA" stroke="#B5561B" stroke-opacity=".35"/><rect x="48" y="632" width="5" height="30" rx="2" fill="#B5561B"/><text x="72" y="646" class="lt" fill="#B5561B">Audio creation</text><text x="72" y="666" class="ls">Reconstructed historical pronunciation, rendered, machine-judged, then heard</text>
+
+<rect x="48" y="128" width="1544" height="458" rx="14" fill="#F8F1EA" stroke="#B5561B" stroke-opacity=".35"/><rect x="48" y="146" width="5" height="30" rx="2" fill="#B5561B"/><text x="72" y="160" class="lt" fill="#B5561B">Language tool pipeline</text><text x="72" y="180" class="ls">From the critical edition to word popups, search and definitions</text>
+
+<text x="48" y="62" class="tt">Language and audio</text>
+<text x="48" y="92" class="st">The word layer under every text, and reconstructed pronunciation</text>
+<rect x="72.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="136.0" y="228" class="cn">Critical edition text</text>
+<text x="136.0" y="250" class="cs">texts/&lt;id&gt;/text*.json</text>
+<text x="136.0" y="268" class="cs">Double-keyed transcription</text>
+<text x="136.0" y="286" class="cs">where no clean digital text</text>
+<text x="136.0" y="304" class="cs">exists</text>
+<rect x="380.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="444.0" y="228" class="cn">NLP (nlp/)</text>
+<text x="444.0" y="250" class="cs">Stanza grc, la, cop</text>
+<text x="444.0" y="268" class="cs">Morpheus, Coptic</text>
+<text x="444.0" y="286" class="cs">Scriptorium</text>
+<text x="444.0" y="304" class="cs">SEDRA (Syriac), Ge&#x27;ez,</text>
+<text x="444.0" y="322" class="cs">Arabic</text>
+<rect x="688.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(710.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="752.0" y="228" class="cn">tokens*.json</text>
+<text x="752.0" y="250" class="cs">Lemma, part of speech,</text>
+<text x="752.0" y="268" class="cs">morphology</text>
+<text x="752.0" y="286" class="cs">Dependency syntax</text>
+<text x="752.0" y="304" class="cs">review.tsv fixes applied</text>
+<rect x="996.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1018.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="1060.0" y="228" class="cn">Word alignment</text>
+<text x="1060.0" y="250" class="cs">SimAlign with PhilBERTa</text>
+<text x="1060.0" y="268" class="cs">Original word to</text>
+<text x="1060.0" y="286" class="cs">translation word</text>
+<rect x="1304.0" y="198" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="214" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1326.0,222) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g>
+<text x="1368.0" y="228" class="cn">web/build_data.py</text>
+<text x="1368.0" y="250" class="cs">Search shards and .syn.bin</text>
+<text x="1368.0" y="268" class="cs">Lemma collocates and</text>
+<text x="1368.0" y="286" class="cs">renderings</text>
+<text x="1368.0" y="304" class="cs">Per-text cache next</text>
+<rect x="72.0" y="388" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="404" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="136.0" y="418" class="cn">Reader language tools</text>
+<text x="136.0" y="440" class="cs">Word popup: gloss, our</text>
+<text x="136.0" y="458" class="cs">definition, lexica</text>
+<text x="136.0" y="476" class="cs">Lemma pages, search</text>
+<text x="136.0" y="494" class="cs">operators, syntax view</text>
+<rect x="380.0" y="388" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="404" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="444.0" y="418" class="cn">Definitions pipeline</text>
+<text x="444.0" y="440" class="cs">Dossier: whole entries +</text>
+<text x="444.0" y="458" class="cs">every passage</text>
+<text x="444.0" y="476" class="cs">Sonnet drafts, verifier,</text>
+<text x="444.0" y="494" class="cs">Opus judge</text>
+<text x="444.0" y="512" class="cs">ship.jsonl read by the</text>
+<text x="444.0" y="530" class="cs">build</text>
+<rect x="688.0" y="388" width="264.0" height="168" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="404" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(710.0,412) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 12h18M8 4v8M13 12v8"/></g>
+<text x="752.0" y="418" class="cn">Lexica and grammars</text>
+<text x="752.0" y="440" class="cs">Best modern first, by</text>
+<text x="752.0" y="458" class="cs">language and kind of text</text>
+<text x="752.0" y="476" class="cs">Semantic studies and</text>
+<text x="752.0" y="494" class="cs">monographs</text>
+<text x="752.0" y="512" class="cs">Pages registered when cited</text>
+<rect x="72.0" y="684" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="700" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,708) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c-1 4-4 7-7 8"/><path d="M13 21l4-10 4 10M14.5 17h5"/></g>
+<text x="136.0" y="714" class="cn">Approved text and</text>
+<text x="136.0" y="734" class="cn">tokens</text>
+<text x="136.0" y="756" class="cs">Same witness, token ids</text>
+<text x="136.0" y="774" class="cs">Words the reader shows are</text>
+<text x="136.0" y="792" class="cs">the words spoken</text>
+<rect x="380.0" y="684" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="700" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,708) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9c1.5 1.5 1.5 4.5 0 6M19 6c3 3 3 9 0 12"/></g>
+<text x="444.0" y="714" class="cn">Pronunciation modules</text>
+<text x="444.0" y="736" class="cs">nlp/pron: grc, lat, cop,</text>
+<text x="444.0" y="754" class="cs">syc, heb, gez, ara, hye</text>
+<text x="444.0" y="772" class="cs">Erasmian Greek, Restored</text>
+<text x="444.0" y="790" class="cs">Latin, Sahidic Coptic</text>
+<text x="444.0" y="808" class="cs">IPA per word</text>
+<rect x="688.0" y="684" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="700" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(710.0,708) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="752.0" y="714" class="cn">Guide audit</text>
+<text x="752.0" y="736" class="cs">Blind seeded sample of 100</text>
+<text x="752.0" y="754" class="cs">words</text>
+<text x="752.0" y="772" class="cs">Hand vocalisation TSV for</text>
+<text x="752.0" y="790" class="cs">Syriac, Hebrew, Arabic</text>
+<rect x="996.0" y="684" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="700" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1018.0,708) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9c1.5 1.5 1.5 4.5 0 6M19 6c3 3 3 9 0 12"/></g>
+<text x="1060.0" y="714" class="cn">Render (read.py)</text>
+<text x="1060.0" y="736" class="cs">--estimate first: billable</text>
+<text x="1060.0" y="754" class="cs">characters</text>
+<text x="1060.0" y="772" class="cs">Clauses of up to 30 words,</text>
+<text x="1060.0" y="790" class="cs">word IPA in SSML</text>
+<text x="1060.0" y="808" class="cs">Cache by voice, input, rate</text>
+<rect x="1304.0" y="684" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1318.0" y="700" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1326.0,708) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="1368.0" y="714" class="cn">Staged gate</text>
+<text x="1368.0" y="736" class="cs">One sentence, then ten,</text>
+<text x="1368.0" y="754" class="cs">then the whole text</text>
+<text x="1368.0" y="772" class="cs">Producer gate, then an</text>
+<text x="1368.0" y="790" class="cs">independent run</text>
+<rect x="72.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="86.0" y="890" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(94.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="136.0" y="904" class="cn">audioqa check.py</text>
+<text x="136.0" y="926" class="cs">-19 LUFS, clicks, cuts,</text>
+<text x="136.0" y="944" class="cs">pauses, pitch</text>
+<text x="136.0" y="962" class="cs">DNSMOS, UTMOS, P.808</text>
+<text x="136.0" y="980" class="cs">Phoneme recognisers against</text>
+<text x="136.0" y="998" class="cs">the IPA</text>
+<rect x="380.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="394.0" y="890" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(402.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9c1.5 1.5 1.5 4.5 0 6M19 6c3 3 3 9 0 12"/></g>
+<text x="444.0" y="904" class="cn">Listening decision</text>
+<text x="444.0" y="926" class="cs">Tim is the Greek ear anchor</text>
+<text x="444.0" y="944" class="cs">Synthetic-sounding voices</text>
+<text x="444.0" y="962" class="cs">rejected (2 Dec)</text>
+<text x="444.0" y="980" class="cs">Voice samples page for the</text>
+<text x="444.0" y="998" class="cs">choice</text>
+<rect x="688.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="702.0" y="890" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(710.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="752.0" y="904" class="cn">Word clips and timings</text>
+<text x="752.0" y="926" class="cs">One clip per spelling and</text>
+<text x="752.0" y="944" class="cs">IPA, 150 ms pad</text>
+<text x="752.0" y="962" class="cs">Word onsets aligned to</text>
+<text x="752.0" y="980" class="cs">token ids</text>
+<rect x="996.0" y="874" width="264.0" height="150" rx="10" fill="#fff" stroke="#CBD2DC"/>
+<rect x="1010.0" y="890" width="38" height="38" rx="8" fill="#B5561B"/>
+<g transform="translate(1018.0,898) scale(0.9166666666666666)" fill="none" stroke="#fff" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></g>
+<text x="1060.0" y="904" class="cn">In the reader</text>
+<text x="1060.0" y="926" class="cs">audio/&lt;text&gt;/&lt;key&gt;/, built</text>
+<text x="1060.0" y="944" class="cs">by web/scripts/audio</text>
+<text x="1060.0" y="962" class="cs">Word panel plays the word;</text>
+<text x="1060.0" y="980" class="cs">passage highlight follows</text>
+<path d="M336.0 273.0 L378.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 273.0 L686.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 273.0 L994.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 273.0 L1302.0 273.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1436.0 348.0 L1436.0 368.0 L204.0 368.0 L204.0 386.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M380.0 472.0 L338.0 472.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M688.0 472.0 L646.0 472.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 759.0 L378.0 759.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 759.0 L686.0 759.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 759.0 L994.0 759.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1260.0 759.0 L1302.0 759.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1436.0 834.0 L1436.0 854.0 L204.0 854.0 L204.0 872.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M336.0 949.0 L378.0 949.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M644.0 949.0 L686.0 949.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M952.0 949.0 L994.0 949.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#ah)"/></svg>
